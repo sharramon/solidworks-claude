@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# SolidWorks lock and backup files
+~$*
+*.SLDBAK
+*.swbak
