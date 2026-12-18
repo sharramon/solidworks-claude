@@ -1,0 +1,11 @@
+### E-020 IAdvancedSaveAsOptions.SaveAsPreviousVersion - value meaning unknown, not attempted
+- Versions: seen on 2027
+- Date / SW: 2026-12-17 / 2027 (tlb 35, RevisionNumber 35.0.0)
+- Intent: save master/ as SolidWorks 2026 for a collaborator
+- Call (planned): `ext.GetAdvancedSaveAsOptions(0)` -> `ao.SaveAsPreviousVersion = <int>` (+ `ModifyItemsNameAndPath` for references) -> `ext.SaveAs3(name, 0, opts, None, ao, 0, 0)`
+- Symptom: none - stopped before calling. The int's meaning is not in swconst.tlb (no enum). The 2026 API page says "SOLIDWORKS version to save to, see ISldWorks::VersionHistory"; the 2024 page calls it a Boolean. This install reports GetLatestSupportedFileVersion = 20000 and VersionHistory = '20000[2026/280]' for its own files, so the number for "2026" could not be determined.
+- Class: UNVERIFIED (open) - guessing would risk a file the recipient cannot open
+- Why: conflicting/unclear docs; help.solidworks.com pages (API and user guide) render with JavaScript, a web fetch returns an empty shell
+- Fix: done by hand in the UI (File > Save As, previous-version file type) - SolidWorks runs its Previous Release Check there. To automate later: save one file by hand as 2026, then read `sw.VersionHistory(thatfile)` to learn the 2026 number, and try the property on a scratch copy.
+- Scope note: any automated down-save
+- UPDATE 2026-12-17 - SOLVED (see E-024): the value is the FILE VERSION number. Tested on a throwaway washer: 19000 -> history gains '19000' (= SW 2026), 18000 works (2025), 17000 and 1 are SILENTLY IGNORED (file stays 20000, SaveAs3 still returns True). 20000 = 2027 (this install).

@@ -1,0 +1,12 @@
+### E-024 Down-save an assembly to 2026 with IAdvancedSaveAsOptions - works, with three traps
+- Versions: seen on 2027
+- Date / SW: 2026-12-17 / 2027 (tlb 35)
+- Intent: SW 2026 copy of master/ (assembly + 9 parts) for a collaborator
+- Call: `ao = ext.GetAdvancedSaveAsOptions(0)`; `ids, names, paths = ao.GetItemsNameAndPath()`; `ao.ModifyItemsNameAndPath(VT_I4 array, VT_BSTR array, VT_BSTR array of folders)`; `ao.SaveAsPreviousVersion = 19000`; `ext.SaveAs3(newpath, 0, options, None, ao, 0, 0)`
+- Symptom 1: without ModifyItemsNameAndPath, SaveAs3 returns (True,0,0) but writes NO file: the top item's path is '<Internal to the assembly>'.
+- Symptom 2: on an assembly, only the assembly (and one part) came out as 19000; the other parts were written as 20000.
+- Symptom 3: options Silent|Copy (3) was NOT honoured for the referenced parts: every open master document was re-pointed to the new copies (lock files ~$ in the output folder). master/ files on disk were not written.
+- Class: GENERAL (confirmed) for 1 and 3; SPECIFIC/unclear for 2
+- Fix: write the copy, then open each part COPY and SaveAs3 it in place with ao (paths from GetItemsNameAndPath, '<...>' -> its own folder) and SaveAsPreviousVersion = 19000, parts first, assembly last. ALWAYS verify with `sw.VersionHistory(file)[-1]` for every file. Afterwards the session shows the copies, not master: close them and reopen master (ask the user first).
+- Better next time: file-copy master to the output folder first (no SolidWorks), ReplaceReferencedDocument if needed, then open the copies and down-save each in place - master is never re-pointed.
+- Scope note: any down-save / save-as of an assembly with references
