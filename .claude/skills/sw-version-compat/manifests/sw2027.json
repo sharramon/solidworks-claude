@@ -1,0 +1,2718 @@
+{
+ "api": {
+  "ActivateDoc3": {
+   "ISldWorks": [
+    "method",
+    "Name",
+    "UseUserPreferences",
+    "Option",
+    "Errors"
+   ]
+  },
+  "ActiveDoc": {
+   "ISldWorks": [
+    "property"
+   ]
+  },
+  "Add2": {
+   "ICustomPropertyManager": [
+    "method",
+    "FieldName",
+    "FieldType",
+    "FieldValue"
+   ],
+   "IEquationMgr": [
+    "method",
+    "Index",
+    "Equation",
+    "Solve"
+   ]
+  },
+  "AddDimension2": {
+   "IModelDoc": [
+    "method",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "IModelDoc2": [
+    "method",
+    "X",
+    "Y",
+    "Z"
+   ]
+  },
+  "AddToDB": {
+   "ISketchManager": [
+    "property"
+   ]
+  },
+  "ArrayData": {
+   "IMathPoint": [
+    "property"
+   ],
+   "IMathTransform": [
+    "property"
+   ],
+   "IMathVector": [
+    "property"
+   ]
+  },
+  "ClearSelection2": {
+   "IModelDoc2": [
+    "method",
+    "All"
+   ]
+  },
+  "CloseDoc": {
+   "ISldWorks": [
+    "method",
+    "Name"
+   ]
+  },
+  "ConstructionGeometry": {
+   "ISketchSegment": [
+    "property"
+   ]
+  },
+  "Create3PointArc": {
+   "IModelDoc": [
+    "method",
+    "P1x",
+    "P1y",
+    "P1z",
+    "P2x",
+    "P2y",
+    "P2z",
+    "P3x",
+    "P3y",
+    "P3z"
+   ],
+   "IModelDoc2": [
+    "method",
+    "P1x",
+    "P1y",
+    "P1z",
+    "P2x",
+    "P2y",
+    "P2z",
+    "P3x",
+    "P3y",
+    "P3z"
+   ],
+   "ISketchManager": [
+    "method",
+    "X1",
+    "Y1",
+    "Z1",
+    "X2",
+    "Y2",
+    "Z2",
+    "X3",
+    "Y3",
+    "Z3"
+   ]
+  },
+  "CreateCircleByRadius": {
+   "IModelDoc": [
+    "method",
+    "P1",
+    "Radius"
+   ],
+   "IModelDoc2": [
+    "method",
+    "P1",
+    "Radius"
+   ],
+   "ISketchManager": [
+    "method",
+    "XC",
+    "YC",
+    "Zc",
+    "Radius"
+   ]
+  },
+  "CreateCornerRectangle": {
+   "ISketchManager": [
+    "method",
+    "X1",
+    "Y1",
+    "Z1",
+    "X2",
+    "Y2",
+    "Z2"
+   ]
+  },
+  "CreateLine": {
+   "IModelDoc": [
+    "method",
+    "P1",
+    "P2"
+   ],
+   "IModelDoc2": [
+    "method",
+    "P1",
+    "P2"
+   ],
+   "IModeler": [
+    "method",
+    "RootPoint",
+    "Direction"
+   ],
+   "ISketchManager": [
+    "method",
+    "X1",
+    "Y1",
+    "Z1",
+    "X2",
+    "Y2",
+    "Z2"
+   ]
+  },
+  "CreateMassProperty": {
+   "IModelDocExtension": [
+    "method"
+   ]
+  },
+  "CreatePolygon": {
+   "ISketchManager": [
+    "method",
+    "XC",
+    "YC",
+    "Zc",
+    "Xp",
+    "Yp",
+    "Zp",
+    "Sides",
+    "Inscribed"
+   ]
+  },
+  "CreateRenderMaterial": {
+   "IModelDocExtension": [
+    "method",
+    "PathName"
+   ]
+  },
+  "CreateSelectData": {
+   "ISelectionMgr": [
+    "method"
+   ]
+  },
+  "CreateSpline2": {
+   "ISketchManager": [
+    "method",
+    "PointData",
+    "SimulateNaturalEnds"
+   ]
+  },
+  "CreateTransform": {
+   "IMathUtility": [
+    "method",
+    "ArrayDataIn"
+   ]
+  },
+  "CylinderParams": {
+   "ISurface": [
+    "property"
+   ]
+  },
+  "Delete": {
+   "IAttribute": [
+    "method",
+    "BuildTree"
+   ],
+   "IComment": [
+    "method"
+   ],
+   "ICustomPropertyManager": [
+    "method",
+    "FieldName"
+   ],
+   "IEquationMgr": [
+    "method",
+    "Index"
+   ],
+   "IMateLoadReference": [
+    "method"
+   ]
+  },
+  "DeleteSelection2": {
+   "IModelDocExtension": [
+    "method",
+    "DeleteOptions"
+   ]
+  },
+  "DisplayWhenAdded": {
+   "ISketchManager": [
+    "property"
+   ]
+  },
+  "DrivenState": {
+   "IDimension": [
+    "property"
+   ]
+  },
+  "EditRollback": {
+   "IFeatureManager": [
+    "method",
+    "Location",
+    "Feature"
+   ],
+   "IModelDoc": [
+    "method"
+   ],
+   "IModelDoc2": [
+    "method"
+   ],
+   "IPartDoc": [
+    "method"
+   ]
+  },
+  "EditSuppress2": {
+   "IModelDoc": [
+    "method"
+   ],
+   "IModelDoc2": [
+    "method"
+   ]
+  },
+  "EditUnsuppress2": {
+   "IModelDoc": [
+    "method"
+   ],
+   "IModelDoc2": [
+    "method"
+   ]
+  },
+  "Equation": {
+   "IEquationMgr": [
+    "method",
+    "Index"
+   ],
+   "IStraightTapElementData": [
+    "property"
+   ]
+  },
+  "EvaluateAll": {
+   "IEquationMgr": [
+    "method"
+   ]
+  },
+  "Extension": {
+   "IModelDoc2": [
+    "property"
+   ]
+  },
+  "FaceInSurfaceSense": {
+   "IFace": [
+    "method"
+   ],
+   "IFace2": [
+    "method"
+   ]
+  },
+  "FeatureByName": {
+   "IAssemblyDoc": [
+    "method",
+    "Name"
+   ],
+   "IComponent2": [
+    "method",
+    "Name"
+   ],
+   "IDrawingDoc": [
+    "method",
+    "Name"
+   ],
+   "IPartDoc": [
+    "method",
+    "Name"
+   ]
+  },
+  "FeatureCut4": {
+   "IFeatureManager": [
+    "method",
+    "Sd",
+    "Flip",
+    "Dir",
+    "T1",
+    "T2",
+    "D1",
+    "D2",
+    "Dchk1",
+    "Dchk2",
+    "Ddir1",
+    "Ddir2",
+    "Dang1",
+    "Dang2",
+    "OffsetReverse1",
+    "OffsetReverse2",
+    "TranslateSurface1",
+    "TranslateSurface2",
+    "NormalCut",
+    "UseFeatScope",
+    "UseAutoSelect",
+    "AssemblyFeatureScope",
+    "AutoSelectComponents",
+    "PropagateFeatureToParts",
+    "T0",
+    "StartOffset",
+    "FlipStartOffset",
+    "OptimizeGeometry"
+   ],
+   "IModelDoc": [
+    "method",
+    "Sd",
+    "Flip",
+    "Dir",
+    "T1",
+    "T2",
+    "D1",
+    "D2",
+    "Dchk1",
+    "Dchk2",
+    "Ddir1",
+    "Ddir2",
+    "Dang1",
+    "Dang2",
+    "OffsetReverse1",
+    "OffsetReverse2",
+    "KeepPieceIndex",
+    "NormalCut"
+   ],
+   "IModelDoc2": [
+    "method",
+    "Sd",
+    "Flip",
+    "Dir",
+    "T1",
+    "T2",
+    "D1",
+    "D2",
+    "Dchk1",
+    "Dchk2",
+    "Ddir1",
+    "Ddir2",
+    "Dang1",
+    "Dang2",
+    "OffsetReverse1",
+    "OffsetReverse2",
+    "KeepPieceIndex",
+    "NormalCut"
+   ]
+  },
+  "FeatureExtrusion3": {
+   "IFeatureManager": [
+    "method",
+    "Sd",
+    "Flip",
+    "Dir",
+    "T1",
+    "T2",
+    "D1",
+    "D2",
+    "Dchk1",
+    "Dchk2",
+    "Ddir1",
+    "Ddir2",
+    "Dang1",
+    "Dang2",
+    "OffsetReverse1",
+    "OffsetReverse2",
+    "TranslateSurface1",
+    "TranslateSurface2",
+    "Merge",
+    "UseFeatScope",
+    "UseAutoSelect",
+    "T0",
+    "StartOffset",
+    "FlipStartOffset"
+   ],
+   "IPartDoc": [
+    "method",
+    "Sd",
+    "Flip",
+    "Dir",
+    "T1",
+    "T2",
+    "D1",
+    "D2",
+    "Dchk1",
+    "Dchk2",
+    "Ddir1",
+    "Ddir2",
+    "Dang1",
+    "Dang2",
+    "OffsetReverse1",
+    "OffsetReverse2",
+    "TranslateSurface1",
+    "TranslateSurface2",
+    "Merge"
+   ]
+  },
+  "FeatureManager": {
+   "IModelDoc2": [
+    "property"
+   ]
+  },
+  "FirstFeature": {
+   "IComponent2": [
+    "method"
+   ],
+   "IModelDoc": [
+    "method"
+   ],
+   "IModelDoc2": [
+    "method"
+   ],
+   "IPartDoc": [
+    "method"
+   ]
+  },
+  "ForceRebuild3": {
+   "IModelDoc": [
+    "method",
+    "TopOnly"
+   ],
+   "IModelDoc2": [
+    "method",
+    "TopOnly"
+   ]
+  },
+  "GetActiveSketch2": {
+   "IModelDoc": [
+    "method"
+   ],
+   "IModelDoc2": [
+    "method"
+   ]
+  },
+  "GetAdvancedSaveAsOptions": {
+   "IModelDocExtension": [
+    "method",
+    "Options"
+   ]
+  },
+  "GetBodies2": {
+   "IComponent2": [
+    "method",
+    "BodyType"
+   ],
+   "IPartDoc": [
+    "method",
+    "BodyType",
+    "BVisibleOnly"
+   ]
+  },
+  "GetBodyBox": {
+   "IBody": [
+    "method"
+   ],
+   "IBody2": [
+    "method"
+   ]
+  },
+  "GetBox": {
+   "IAssemblyDoc": [
+    "method",
+    "Options"
+   ],
+   "IComponent": [
+    "method",
+    "IncludeRefPlanes",
+    "IncludeSketches"
+   ],
+   "IComponent2": [
+    "method",
+    "IncludeRefPlanes",
+    "IncludeSketches"
+   ],
+   "IFace": [
+    "method"
+   ],
+   "IFace2": [
+    "method"
+   ],
+   "IFeature": [
+    "method",
+    "BBox"
+   ]
+  },
+  "GetCenterPoint2": {
+   "IRenderMaterial": [
+    "method",
+    "CenterPt_X",
+    "CenterPt_Y",
+    "CenterPt_Z"
+   ],
+   "ISketchArc": [
+    "method"
+   ],
+   "ISketchEllipse": [
+    "method"
+   ]
+  },
+  "GetComponents": {
+   "IAssemblyDoc": [
+    "method",
+    "ToplevelOnly"
+   ],
+   "IBomTableAnnotation": [
+    "method",
+    "RowIndex"
+   ],
+   "ICollision": [
+    "method"
+   ],
+   "ICollisionDetectionGroup": [
+    "method"
+   ],
+   "IExplodeStep": [
+    "method"
+   ],
+   "IHoleSeriesFeatureData": [
+    "method"
+   ],
+   "IHoleSeriesFeatureData2": [
+    "method"
+   ]
+  },
+  "GetConstrainedStatus": {
+   "IComponent": [
+    "method"
+   ],
+   "IComponent2": [
+    "method"
+   ],
+   "ISketch": [
+    "method"
+   ]
+  },
+  "GetCount": {
+   "IColorTable": [
+    "method"
+   ],
+   "IEquationMgr": [
+    "method"
+   ],
+   "ILayerMgr": [
+    "method"
+   ]
+  },
+  "GetDimension2": {
+   "IDisplayDimension": [
+    "method",
+    "Index"
+   ]
+  },
+  "GetDocumentDependencies2": {
+   "ISldWorks": [
+    "method",
+    "Document",
+    "Traverseflag",
+    "Searchflag",
+    "AddReadOnlyInfo"
+   ]
+  },
+  "GetEdgesCount": {
+   "IHemFeatureData": [
+    "method"
+   ],
+   "IRipFeatureData": [
+    "method"
+   ],
+   "IRuledSurfaceFeatureData": [
+    "method"
+   ],
+   "ISketchContour": [
+    "method"
+   ],
+   "ISketchRegion": [
+    "method"
+   ]
+  },
+  "GetEndPoint2": {
+   "ISketchArc": [
+    "method"
+   ],
+   "ISketchEllipse": [
+    "method"
+   ],
+   "ISketchLine": [
+    "method"
+   ],
+   "ISketchParabola": [
+    "method"
+   ]
+  },
+  "GetEquationMgr": {
+   "IModelDoc2": [
+    "method"
+   ]
+  },
+  "GetErrorCode2": {
+   "IFeature": [
+    "method",
+    "IsWarning"
+   ]
+  },
+  "GetExecutablePath": {
+   "ISldWorks": [
+    "method"
+   ]
+  },
+  "GetFaces": {
+   "IBody2": [
+    "method"
+   ],
+   "IFeature": [
+    "method"
+   ],
+   "IMateLoadReference": [
+    "method",
+    "WhichOne"
+   ],
+   "IMidSurface3": [
+    "method"
+   ],
+   "ISMCornerReliefData": [
+    "method",
+    "Face1",
+    "Face2",
+    "Face3"
+   ],
+   "ISimpleFilletFeatureData2": [
+    "method",
+    "WhichFaceList"
+   ],
+   "IWeldmentBeadFeatureData": [
+    "method",
+    "Side",
+    "FaceSet1",
+    "FaceSet2"
+   ]
+  },
+  "GetFirstDisplayDimension": {
+   "IFeature": [
+    "method"
+   ],
+   "IView": [
+    "method"
+   ]
+  },
+  "GetFirstDocument": {
+   "ISldWorks": [
+    "method"
+   ]
+  },
+  "GetID": {
+   "IComponent2": [
+    "method"
+   ],
+   "IConfiguration": [
+    "method"
+   ],
+   "IEdge": [
+    "method"
+   ],
+   "IFeature": [
+    "method"
+   ],
+   "ILayer": [
+    "method"
+   ],
+   "ILight": [
+    "method"
+   ],
+   "ISheet": [
+    "method"
+   ],
+   "ISketchHatch": [
+    "method"
+   ],
+   "ISketchPoint": [
+    "method"
+   ],
+   "ISketchSegment": [
+    "method"
+   ]
+  },
+  "GetItemsNameAndPath": {
+   "IAdvancedSaveAsOptions": [
+    "method",
+    "IdsList",
+    "NamesList",
+    "PathsList"
+   ]
+  },
+  "GetNames": {
+   "ICustomPropertyManager": [
+    "method"
+   ]
+  },
+  "GetNext": {
+   "IAnnotation": [
+    "method"
+   ],
+   "IBlockInstance": [
+    "method"
+   ],
+   "ICThread": [
+    "method"
+   ],
+   "ICenterLine": [
+    "method"
+   ],
+   "ICenterMark": [
+    "method"
+   ],
+   "ICenterOfMass": [
+    "method"
+   ],
+   "ICoEdge": [
+    "method"
+   ],
+   "ICustomSymbol": [
+    "method"
+   ],
+   "IDatumOrigin": [
+    "method"
+   ],
+   "IDatumTag": [
+    "method"
+   ],
+   "IDatumTargetSym": [
+    "method"
+   ],
+   "IDisplayDimension": [
+    "method"
+   ],
+   "IDowelSymbol": [
+    "method"
+   ],
+   "ILoop": [
+    "method"
+   ],
+   "ILoop2": [
+    "method"
+   ],
+   "IModelDoc": [
+    "method"
+   ],
+   "IModelDoc2": [
+    "method"
+   ],
+   "IModelView": [
+    "method"
+   ],
+   "IMultiJogLeader": [
+    "method"
+   ],
+   "INote": [
+    "method"
+   ],
+   "IRevisionCloud": [
+    "method"
+   ],
+   "ISFSymbol": [
+    "method"
+   ],
+   "ITableAnnotation": [
+    "method"
+   ],
+   "ITreeControlItem": [
+    "method"
+   ],
+   "IWeldBead": [
+    "method"
+   ],
+   "IWeldSymbol": [
+    "method"
+   ]
+  },
+  "GetNextDisplayDimension": {
+   "IFeature": [
+    "method",
+    "DispIn"
+   ]
+  },
+  "GetNextFeature": {
+   "IFeature": [
+    "method"
+   ]
+  },
+  "GetOpenDocumentByName": {
+   "ISldWorks": [
+    "method",
+    "DocumentName"
+   ]
+  },
+  "GetPartBox": {
+   "IPartDoc": [
+    "method",
+    "NoConversion"
+   ]
+  },
+  "GetPathName": {
+   "IComponent": [
+    "method"
+   ],
+   "IComponent2": [
+    "method"
+   ],
+   "IModelDoc": [
+    "method"
+   ],
+   "IModelDoc2": [
+    "method"
+   ]
+  },
+  "GetSketchPoints2": {
+   "ISketch": [
+    "method"
+   ]
+  },
+  "GetSketchRegions": {
+   "ISketch": [
+    "method"
+   ]
+  },
+  "GetSketchSegments": {
+   "ISketch": [
+    "method"
+   ],
+   "ISketchContour": [
+    "method"
+   ],
+   "ISketchPath": [
+    "method"
+   ],
+   "IStructuralMemberFeatureData": [
+    "method",
+    "PBodyIn"
+   ]
+  },
+  "GetSpecificFeature2": {
+   "IFeature": [
+    "method"
+   ]
+  },
+  "GetStartPoint2": {
+   "ISketchArc": [
+    "method"
+   ],
+   "ISketchEllipse": [
+    "method"
+   ],
+   "ISketchLine": [
+    "method"
+   ],
+   "ISketchParabola": [
+    "method"
+   ]
+  },
+  "GetSurface": {
+   "IFace": [
+    "method"
+   ],
+   "IFace2": [
+    "method"
+   ]
+  },
+  "GetTitle": {
+   "IDesignTable": [
+    "method"
+   ],
+   "IModelDoc": [
+    "method"
+   ],
+   "IModelDoc2": [
+    "method"
+   ]
+  },
+  "GetType": {
+   "IAnnotation": [
+    "method"
+   ],
+   "IBody": [
+    "method"
+   ],
+   "IBody2": [
+    "method"
+   ],
+   "IComponent2": [
+    "method"
+   ],
+   "ICustomPropertyManager": [
+    "method",
+    "FieldName"
+   ],
+   "IDimension": [
+    "method"
+   ],
+   "IDisplayDimension": [
+    "method"
+   ],
+   "IEntity": [
+    "method"
+   ],
+   "IModelDoc": [
+    "method"
+   ],
+   "IModelDoc2": [
+    "method"
+   ],
+   "IOneBendFeatureData": [
+    "method"
+   ],
+   "IParameter": [
+    "method"
+   ],
+   "ISketchSegment": [
+    "method"
+   ],
+   "ISplitLineFeatureData": [
+    "method"
+   ],
+   "ISurfaceTrimFeatureData": [
+    "method"
+   ]
+  },
+  "GetTypeName2": {
+   "IFeature": [
+    "method"
+   ]
+  },
+  "GetUserPreferenceStringValue": {
+   "IModelDoc": [
+    "method",
+    "UserPreference"
+   ],
+   "IModelDoc2": [
+    "method",
+    "UserPreference"
+   ],
+   "ISldWorks": [
+    "method",
+    "UserPreference"
+   ]
+  },
+  "GlobalVariable": {
+   "IEquationMgr": [
+    "method",
+    "Index"
+   ]
+  },
+  "InsertCutBlend": {
+   "IFeatureManager": [
+    "method",
+    "Closed",
+    "KeepTangency",
+    "ForceNonRational",
+    "TessToleranceFactor",
+    "StartMatchingType",
+    "EndMatchingType",
+    "IsThinBody",
+    "Thickness1",
+    "Thickness2",
+    "ThinType",
+    "UseFeatScope",
+    "UseAutoSelect"
+   ],
+   "IModelDoc": [
+    "method",
+    "Closed"
+   ],
+   "IModelDoc2": [
+    "method",
+    "Closed"
+   ]
+  },
+  "InsertFeatureChamfer": {
+   "IFeatureManager": [
+    "method",
+    "Options",
+    "ChamferType",
+    "Width",
+    "Angle",
+    "OtherDist",
+    "VertexChamDist1",
+    "VertexChamDist2",
+    "VertexChamDist3"
+   ]
+  },
+  "InsertMirrorFeature2": {
+   "IFeatureManager": [
+    "method",
+    "BMirrorBody",
+    "BGeometryPattern",
+    "BMerge",
+    "BKnit",
+    "ScopeOptions"
+   ]
+  },
+  "InsertProtrusionBlend2": {
+   "IFeatureManager": [
+    "method",
+    "Closed",
+    "KeepTangency",
+    "ForceNonRational",
+    "TessToleranceFactor",
+    "StartMatchingType",
+    "EndMatchingType",
+    "StartTangentLength",
+    "EndTangentLength",
+    "StartTangentDir",
+    "EndTangentDir",
+    "IsThinBody",
+    "Thickness1",
+    "Thickness2",
+    "ThinType",
+    "Merge",
+    "UseFeatScope",
+    "UseAutoSelect",
+    "GuideCurveInfluence"
+   ],
+   "IModelDoc": [
+    "method",
+    "Closed",
+    "KeepTangency",
+    "ForceNonRational"
+   ],
+   "IModelDoc2": [
+    "method",
+    "Closed",
+    "KeepTangency",
+    "ForceNonRational"
+   ]
+  },
+  "InsertRefPlane": {
+   "IFeatureManager": [
+    "method",
+    "FirstConstraint",
+    "FirstConstraintAngleOrDistance",
+    "SecondConstraint",
+    "SecondConstraintAngleOrDistance",
+    "ThirdConstraint",
+    "ThirdConstraintAngleOrDistance"
+   ]
+  },
+  "InsertSketch": {
+   "IModelDoc": [
+    "method"
+   ],
+   "IModelDoc2": [
+    "method"
+   ],
+   "ISketchManager": [
+    "method",
+    "UpdateEditRebuild"
+   ]
+  },
+  "IsCylinder": {
+   "ISurface": [
+    "method"
+   ]
+  },
+  "IsSuppressed2": {
+   "IFeature": [
+    "method",
+    "Config_opt",
+    "Config_names"
+   ]
+  },
+  "Mark": {
+   "IPropertyManagerPageSelectionbox": [
+    "property"
+   ],
+   "ISelectData": [
+    "property"
+   ]
+  },
+  "ModelToSketchTransform": {
+   "ISketch": [
+    "property"
+   ]
+  },
+  "ModifyItemsNameAndPath": {
+   "IAdvancedSaveAsOptions": [
+    "method",
+    "IdsList",
+    "NamesList",
+    "PathsList"
+   ]
+  },
+  "Name": {
+   "IBlockDefinition": [
+    "property"
+   ],
+   "IBody2": [
+    "property"
+   ],
+   "IBomFeature": [
+    "property"
+   ],
+   "ICommandGroup": [
+    "property"
+   ],
+   "ICommandTab": [
+    "property"
+   ],
+   "IComment": [
+    "property"
+   ],
+   "IComponent": [
+    "property"
+   ],
+   "IComponent2": [
+    "property"
+   ],
+   "IConfiguration": [
+    "property"
+   ],
+   "IDimension": [
+    "property"
+   ],
+   "IDrawingComponent": [
+    "property"
+   ],
+   "IExplodeStep": [
+    "property"
+   ],
+   "IFeature": [
+    "property"
+   ],
+   "ILayer": [
+    "property"
+   ],
+   "IManipulator": [
+    "property"
+   ],
+   "IMateLoadReference": [
+    "property"
+   ],
+   "IMateReference": [
+    "property"
+   ],
+   "IPartExplodeStep": [
+    "property"
+   ],
+   "ISketchBlockInstance": [
+    "property"
+   ],
+   "ISnapShot": [
+    "property"
+   ],
+   "ITextAndCustomProperty": [
+    "property"
+   ],
+   "IView": [
+    "property"
+   ],
+   "IView3D": [
+    "property"
+   ]
+  },
+  "Name2": {
+   "IComponent": [
+    "property"
+   ],
+   "IComponent2": [
+    "property"
+   ],
+   "IConnectionPointFeatureData": [
+    "property"
+   ]
+  },
+  "NewDocument": {
+   "ISldWorks": [
+    "method",
+    "TemplateName",
+    "PaperSize",
+    "Width",
+    "Height"
+   ]
+  },
+  "OpenDoc6": {
+   "ISldWorks": [
+    "method",
+    "FileName",
+    "Type",
+    "Options",
+    "Configuration",
+    "Errors",
+    "Warnings"
+   ]
+  },
+  "ReplaceReferencedDocument": {
+   "ISldWorks": [
+    "method",
+    "ReferencingDocument",
+    "ReferencedDocument",
+    "NewReference"
+   ]
+  },
+  "RevisionNumber": {
+   "ISldWorks": [
+    "method"
+   ]
+  },
+  "Save3": {
+   "IModelDoc2": [
+    "method",
+    "Options",
+    "Errors",
+    "Warnings"
+   ]
+  },
+  "SaveAs3": {
+   "IModelDoc": [
+    "method",
+    "NewName",
+    "SaveAsVersion",
+    "Options"
+   ],
+   "IModelDoc2": [
+    "method",
+    "NewName",
+    "SaveAsVersion",
+    "Options"
+   ],
+   "IModelDocExtension": [
+    "method",
+    "Name",
+    "Version",
+    "Options",
+    "ExportData",
+    "AdvancedSaveAsOptions",
+    "Errors",
+    "Warnings"
+   ]
+  },
+  "SaveAsPreviousVersion": {
+   "IAdvancedSaveAsOptions": [
+    "property"
+   ]
+  },
+  "Select2": {
+   "IAnnotation": [
+    "method",
+    "Append",
+    "Mark"
+   ],
+   "IBody2": [
+    "method",
+    "Append",
+    "Data"
+   ],
+   "IComponent2": [
+    "method",
+    "Append",
+    "Mark"
+   ],
+   "IConfiguration": [
+    "method",
+    "AppendFlag",
+    "SelectData"
+   ],
+   "IEntity": [
+    "method",
+    "Append",
+    "Mark"
+   ],
+   "IFeature": [
+    "method",
+    "Append",
+    "Mark"
+   ],
+   "ISilhouetteEdge": [
+    "method",
+    "Append",
+    "Data"
+   ],
+   "ISketchContour": [
+    "method",
+    "Append",
+    "Data"
+   ],
+   "ISketchHatch": [
+    "method",
+    "Append",
+    "Mark"
+   ],
+   "ISketchPoint": [
+    "method",
+    "Append",
+    "Mark"
+   ],
+   "ISketchRegion": [
+    "method",
+    "Append",
+    "Data"
+   ],
+   "ISketchSegment": [
+    "method",
+    "Append",
+    "Mark"
+   ]
+  },
+  "Select4": {
+   "IComponent2": [
+    "method",
+    "Append",
+    "Data",
+    "ShowPopup"
+   ],
+   "IEntity": [
+    "method",
+    "Append",
+    "Data"
+   ],
+   "ISketchHatch": [
+    "method",
+    "Append",
+    "Data"
+   ],
+   "ISketchPoint": [
+    "method",
+    "Append",
+    "Data"
+   ],
+   "ISketchSegment": [
+    "method",
+    "Append",
+    "Data"
+   ]
+  },
+  "SelectByID2": {
+   "IModelDocExtension": [
+    "method",
+    "Name",
+    "Type",
+    "X",
+    "Y",
+    "Z",
+    "Append",
+    "Mark",
+    "Callout",
+    "SelectOption"
+   ]
+  },
+  "SelectionManager": {
+   "IModelDoc": [
+    "property"
+   ],
+   "IModelDoc2": [
+    "property"
+   ]
+  },
+  "SetEquation": {
+   "IEquationMgr": [
+    "method",
+    "Index",
+    "arg1"
+   ]
+  },
+  "SetUserPreferenceToggle": {
+   "IModelDoc": [
+    "method",
+    "UserPreferenceValue",
+    "OnFlag"
+   ],
+   "IModelDoc2": [
+    "method",
+    "UserPreferenceValue",
+    "OnFlag"
+   ],
+   "IModelDocExtension": [
+    "method",
+    "UserPref",
+    "UserPrefOption",
+    "Value"
+   ],
+   "ISldWorks": [
+    "method",
+    "UserPreferenceValue",
+    "OnFlag"
+   ]
+  },
+  "ShowNamedView2": {
+   "IModelDoc": [
+    "method",
+    "VName",
+    "ViewId"
+   ],
+   "IModelDoc2": [
+    "method",
+    "VName",
+    "ViewId"
+   ]
+  },
+  "SketchAddConstraints": {
+   "IModelDoc": [
+    "method",
+    "IdStr"
+   ],
+   "IModelDoc2": [
+    "method",
+    "IdStr"
+   ]
+  },
+  "SketchManager": {
+   "IModelDoc2": [
+    "property"
+   ]
+  },
+  "SystemValue": {
+   "IDimension": [
+    "property"
+   ]
+  },
+  "Transform2": {
+   "IComponent2": [
+    "property"
+   ]
+  },
+  "VersionHistory": {
+   "IModelDoc": [
+    "method"
+   ],
+   "IModelDoc2": [
+    "method"
+   ],
+   "ISldWorks": [
+    "method",
+    "FileName"
+   ]
+  },
+  "ViewZoomtofit2": {
+   "IModelDoc": [
+    "method"
+   ],
+   "IModelDoc2": [
+    "method"
+   ]
+  },
+  "Visible": {
+   "IAnnotation": [
+    "property"
+   ],
+   "IBody": [
+    "property"
+   ],
+   "IBody2": [
+    "property"
+   ],
+   "ICommandTab": [
+    "property"
+   ],
+   "IComponent": [
+    "property"
+   ],
+   "IComponent2": [
+    "property"
+   ],
+   "IDrawingComponent": [
+    "property"
+   ],
+   "IFeature": [
+    "property"
+   ],
+   "ILayer": [
+    "property"
+   ],
+   "IManipulator": [
+    "property"
+   ],
+   "IModelDoc": [
+    "property"
+   ],
+   "IModelDoc2": [
+    "property"
+   ],
+   "INote": [
+    "property"
+   ],
+   "IProjectionArrow": [
+    "property"
+   ],
+   "IPropertyManagerPageControl": [
+    "property"
+   ],
+   "IPropertyManagerPageGroup": [
+    "property"
+   ],
+   "ISketchBlockInstance": [
+    "property"
+   ],
+   "ISldWorks": [
+    "property"
+   ],
+   "IStatusBarPane": [
+    "property"
+   ]
+  },
+  "Volume": {
+   "IInterference": [
+    "property"
+   ],
+   "IMassProperty": [
+    "property"
+   ],
+   "IMassProperty2": [
+    "property"
+   ]
+  }
+ },
+ "enums": {
+  "swBodyType_e": {
+   "swAllBodies": -1,
+   "swEmptyBody": 5,
+   "swGeneralBody": 4,
+   "swGraphicsBody": 7,
+   "swMeshBody": 6,
+   "swMinimumBody": 3,
+   "swSheetBody": 1,
+   "swSolidBody": 0,
+   "swWireBody": 2
+  },
+  "swChamferType_e": {
+   "swChamferAngleDistance": 1,
+   "swChamferDistanceDistance": 2,
+   "swChamferEqualDistance": 16,
+   "swChamferVertex": 3
+  },
+  "swConstrainedStatus_e": {
+   "swAutosolveOff": 7,
+   "swFullyConstrained": 3,
+   "swInvalidSolution": 6,
+   "swNoSolution": 5,
+   "swOverConstrained": 4,
+   "swUnderConstrained": 2,
+   "swUnknownConstraint": 1
+  },
+  "swDeleteSelectionOptions_e": {
+   "swDelete_Absorbed": 2,
+   "swDelete_Advanced": 4,
+   "swDelete_Children": 1
+  },
+  "swDimensionDrivenState_e": {
+   "swDimensionDriven": 1,
+   "swDimensionDrivenUnknown": 0,
+   "swDimensionDriving": 2
+  },
+  "swDimensionParamType_e": {
+   "swDimensionParamTypeDoubleAngular": 1,
+   "swDimensionParamTypeDoubleLinear": 0,
+   "swDimensionParamTypeInteger": 2,
+   "swDimensionParamTypeUnknown": -1
+  },
+  "swDimensionType_e": {
+   "swAngularDimension": 3,
+   "swAngularOrdinateDimension": 16,
+   "swArcLengthDimension": 4,
+   "swChamferDimension": 10,
+   "swDiameterDimension": 6,
+   "swDiametricLinearDimension": 15,
+   "swDimensionTypeUnknown": 0,
+   "swHorLinearDimension": 11,
+   "swHorOrdinateDimension": 7,
+   "swLinearDimension": 2,
+   "swOrdinateDimension": 1,
+   "swRadialDimension": 5,
+   "swRadialLinearDimension": 14,
+   "swScalarDimension": 13,
+   "swVertLinearDimension": 12,
+   "swVertOrdinateDimension": 8,
+   "swZAxisDimension": 9
+  },
+  "swDocumentTypes_e": {
+   "swDocASSEMBLY": 2,
+   "swDocDRAWING": 3,
+   "swDocIMPORTED_ASSEMBLY": 7,
+   "swDocIMPORTED_PART": 6,
+   "swDocLAYOUT": 5,
+   "swDocNONE": 0,
+   "swDocPART": 1,
+   "swDocSDM": 4
+  },
+  "swEndConditions_e": {
+   "swEndCondBlind": 0,
+   "swEndCondMidPlane": 6,
+   "swEndCondOffsetFromSurface": 5,
+   "swEndCondThroughAll": 1,
+   "swEndCondThroughAllBoth": 9,
+   "swEndCondThroughNext": 2,
+   "swEndCondUpToBody": 7,
+   "swEndCondUpToNext": 11,
+   "swEndCondUpToSelection": 10,
+   "swEndCondUpToSurface": 4,
+   "swEndCondUpToVertex": 3
+  },
+  "swFeatureChamferOption_e": {
+   "swFeatureChamferFlipDirection": 1,
+   "swFeatureChamferKeepFeature": 2,
+   "swFeatureChamferPropagateFeatToParts": 8,
+   "swFeatureChamferTangentPropagation": 4
+  },
+  "swInConfigurationOpts_e": {
+   "swAllConfiguration": 2,
+   "swConfigPropertySuppressFeatures": 0,
+   "swLinkedToParent": 4,
+   "swSpecifyConfiguration": 3,
+   "swSpeedpakConfiguration": 5,
+   "swThisConfiguration": 1
+  },
+  "swMoveRollbackBarTo_e": {
+   "swMoveRollbackBarToAfterFeature": 4,
+   "swMoveRollbackBarToBeforeFeature": 3,
+   "swMoveRollbackBarToEnd": 1,
+   "swMoveRollbackBarToPreviousPosition": 2
+  },
+  "swOpenDocOptions_e": {
+   "swOpenDocOptions_AdvancedConfig": 8192,
+   "swOpenDocOptions_AutoMissingConfig": 32,
+   "swOpenDocOptions_DontLoadHiddenComponents": 256,
+   "swOpenDocOptions_LDR_EditAssembly": 2048,
+   "swOpenDocOptions_LoadExternalReferencesInMemory": 512,
+   "swOpenDocOptions_LoadLightweight": 128,
+   "swOpenDocOptions_LoadModel": 16,
+   "swOpenDocOptions_OpenDetailingMode": 1024,
+   "swOpenDocOptions_OverrideDefaultLoadLightweight": 64,
+   "swOpenDocOptions_RapidDraft": 8,
+   "swOpenDocOptions_ReadOnly": 2,
+   "swOpenDocOptions_Silent": 1,
+   "swOpenDocOptions_SpeedPak": 4096,
+   "swOpenDocOptions_ViewOnly": 4
+  },
+  "swRefPlaneReferenceConstraints_e": {
+   "swRefPlaneReferenceConstraint_Angle": 16,
+   "swRefPlaneReferenceConstraint_Coincident": 4,
+   "swRefPlaneReferenceConstraint_Distance": 8,
+   "swRefPlaneReferenceConstraint_MidPlane": 128,
+   "swRefPlaneReferenceConstraint_OptionFlip": 256,
+   "swRefPlaneReferenceConstraint_OptionOriginOnCurve": 512,
+   "swRefPlaneReferenceConstraint_OptionProjectAlongSketchNormal": 2048,
+   "swRefPlaneReferenceConstraint_OptionProjectToNearestLocation": 1024,
+   "swRefPlaneReferenceConstraint_OptionReferenceFlip": 8192,
+   "swRefPlaneReferenceConstraint_Parallel": 1,
+   "swRefPlaneReferenceConstraint_ParallelToScreen": 4096,
+   "swRefPlaneReferenceConstraint_Perpendicular": 2,
+   "swRefPlaneReferenceConstraint_Project": 64,
+   "swRefPlaneReferenceConstraint_Tangent": 32
+  },
+  "swSaveAsOptions_e": {
+   "swSaveAsOptions_AvoidRebuildOnSave": 8,
+   "swSaveAsOptions_Copy": 2,
+   "swSaveAsOptions_CopyAndOpen": 512,
+   "swSaveAsOptions_DetachedDrawing": 128,
+   "swSaveAsOptions_ExportTo2DPdfFromInspection": 2048,
+   "swSaveAsOptions_IgnoreBiography": 256,
+   "swSaveAsOptions_IncludeVirtualSubAsmComps": 1024,
+   "swSaveAsOptions_OverrideSaveEmodel": 32,
+   "swSaveAsOptions_PropagateVisualProperties": 4096,
+   "swSaveAsOptions_SaveEmodelData": 64,
+   "swSaveAsOptions_SaveReferenced": 4,
+   "swSaveAsOptions_Silent": 1,
+   "swSaveAsOptions_UpdateInactiveViews": 16
+  },
+  "swSaveAsVersion_e": {
+   "swSaveAsCurrentVersion": 0,
+   "swSaveAsDetachedDrawing": 4,
+   "swSaveAsFormatProE": 2,
+   "swSaveAsSW98plus": 1,
+   "swSaveAsStandardDrawing": 3
+  },
+  "swUserPreferenceStringValue_e": {
+   "swAutoSaveDirectory": 53,
+   "swBackupDirectory": 11,
+   "swBomTableBOMHeaderCustomText_ForIndentedBOM": 121,
+   "swBomTableBOMHeaderCustomText_ForPartOnlyBOM": 120,
+   "swBomTableBOMHeaderCustomText_ForTopLevelOnlyBOM": 119,
+   "swBorderLayer": 106,
+   "swCenterLineLayer": 87,
+   "swCenterMarkLayer": 88,
+   "swColorsBackgroundImageFile": 54,
+   "swCustomPropertyUsedAsComponentDescription": 18,
+   "swDefaultTemplateAssembly": 9,
+   "swDefaultTemplateDrawing": 10,
+   "swDefaultTemplatePart": 8,
+   "swDetailingAuxViewLabels_CustomName": 85,
+   "swDetailingAuxViewLabels_CustomScale": 86,
+   "swDetailingBOMLowerCustomProperty": 56,
+   "swDetailingBOMUpperCustomProperty": 55,
+   "swDetailingDetailViewLabels_CustomName": 81,
+   "swDetailingDetailViewLabels_CustomScale": 82,
+   "swDetailingDimensionStandardName": 65,
+   "swDetailingLayer": 63,
+   "swDetailingMiscView_CustomName": 94,
+   "swDetailingMiscView_CustomScale": 95,
+   "swDetailingNextDatumFeatureLabel": 15,
+   "swDetailingOrthoView_CustomName": 97,
+   "swDetailingOrthoView_CustomScale": 98,
+   "swDetailingSectionViewLabels_CustomName": 83,
+   "swDetailingSectionViewLabels_CustomScale": 84,
+   "swDimXpertGeneralToleranceCustomTable": 116,
+   "swDraftStandardExclusionList": 96,
+   "swDrawingAreaHatchPattern": 14,
+   "swDrawingCustomPropertyUsedAsRevision": 36,
+   "swElecCableTrayDuctName": 100,
+   "swElecCableTrayElbowName": 103,
+   "swElecDuctingDuctName": 99,
+   "swElecDuctingElbowName": 102,
+   "swExportIFCType": 73,
+   "swExportOutputCoordinateSystem": 134,
+   "swFileLocations3DCCModelFolder": 58,
+   "swFileLocationsAppearances": 42,
+   "swFileLocationsBOMTemplates": 22,
+   "swFileLocationsBendCalculationTable": 71,
+   "swFileLocationsBendNoteFormatFile": 45,
+   "swFileLocationsBendTable": 12,
+   "swFileLocationsBendTableTemplate": 79,
+   "swFileLocationsBlocks": 5,
+   "swFileLocationsColorSwatches": 30,
+   "swFileLocationsConnectedLibrary": 133,
+   "swFileLocationsCostingReportTemplateFolder": 76,
+   "swFileLocationsCostingTemplates": 77,
+   "swFileLocationsCustomAppearances": 67,
+   "swFileLocationsCustomDecals": 68,
+   "swFileLocationsCustomPropertyFile": 25,
+   "swFileLocationsCustomScenes": 69,
+   "swFileLocationsDefaultSave": 117,
+   "swFileLocationsDefeatureRuleSets": 135,
+   "swFileLocationsDesignCheckerFile": 48,
+   "swFileLocationsDesignJournalTemplate": 40,
+   "swFileLocationsDesignLibrary": 38,
+   "swFileLocationsDimensionFavorites": 27,
+   "swFileLocationsDocumentTemplates": 6,
+   "swFileLocationsDocuments": 1,
+   "swFileLocationsDraftingStandard": 64,
+   "swFileLocationsDrawingScaleStandard": 122,
+   "swFileLocationsFamilyTableTemplates": 140,
+   "swFileLocationsFuncBldrSegTypeDefinitions": 74,
+   "swFileLocationsGeneralTablesTemplate": 108,
+   "swFileLocationsHatchPatternFile": 127,
+   "swFileLocationsHoleCalloutFormatFile": 26,
+   "swFileLocationsHoleTableTemplates": 33,
+   "swFileLocationsHoleWizardFavoritesDB": 59,
+   "swFileLocationsInspectionExports": 131,
+   "swFileLocationsInspectionProjects": 128,
+   "swFileLocationsInspectionReports": 129,
+   "swFileLocationsJournalFile": 24,
+   "swFileLocationsLibraryFeatures": 19,
+   "swFileLocationsLights": 44,
+   "swFileLocationsLineStyleDefinitions": 39,
+   "swFileLocationsMacroFeatures": 20,
+   "swFileLocationsMacros": 23,
+   "swFileLocationsMaterialDatabases": 28,
+   "swFileLocationsNewSheetFormat": 93,
+   "swFileLocationsPaletteAssemblies": 17,
+   "swFileLocationsPaletteFeatures": 2,
+   "swFileLocationsPaletteFormTools": 4,
+   "swFileLocationsPaletteParts": 3,
+   "swFileLocationsPointCloudRepositories": 142,
+   "swFileLocationsPunchTableTemplate": 80,
+   "swFileLocationsRevisionTableTemplates": 35,
+   "swFileLocationsRouteCableLibrary": 41,
+   "swFileLocationsRouteComponentLibrary": 37,
+   "swFileLocationsRouteCoveringLibrary": 47,
+   "swFileLocationsScenes": 43,
+   "swFileLocationsSearchPaths": 60,
+   "swFileLocationsSheetFormat": 7,
+   "swFileLocationsSheetMetalGaugeTable": 61,
+   "swFileLocationsSpellingFolders": 62,
+   "swFileLocationsStructureSystemsConnectionElements": 132,
+   "swFileLocationsSustainabilityReportTemplateFolder": 75,
+   "swFileLocationsSymbolLibraryFolder": 92,
+   "swFileLocationsTextures": 31,
+   "swFileLocationsThemeFolder": 72,
+   "swFileLocationsThreadProfiles": 107,
+   "swFileLocationsTitleBlockTableTemplate": 70,
+   "swFileLocationsTxCalloutFormatFile": 57,
+   "swFileLocationsTxGeneralFileLocation": 109,
+   "swFileLocationsWebFolders": 21,
+   "swFileLocationsWeldTableTemplate": 78,
+   "swFileLocationsWeldmentCutListTemplates": 34,
+   "swFileLocationsWeldmentProfiles": 29,
+   "swFileLocationsWeldmentPropertyFile": 32,
+   "swFileSaveAsCoordinateSystem": 16,
+   "swHoleTagsList": 118,
+   "swHoleWizardToolBoxFolder": 52,
+   "swHvacCirDuctName": 102,
+   "swHvacCirElbowName": 105,
+   "swHvacRectDuctName": 101,
+   "swHvacRectElbowName": 104,
+   "swIFCExportPropertySetMappingFile": 138,
+   "swLastSynchronizationTimeStamp": 130,
+   "swMaterialPropertyCrosshatchPattern": 13,
+   "swMultiCAD_ImportQueuePath": 141,
+   "swMySldSettings": 110,
+   "swOppPrefixSuffixText": 136,
+   "swOverriddenQuantityColumnName": 66,
+   "swReferenceTriadXLabel": 49,
+   "swReferenceTriadYLabel": 50,
+   "swReferenceTriadZLabel": 51,
+   "swSMGMetaPropertyName": 139,
+   "swSearchDissectionLocation": 91,
+   "swSeparatorCharacterForDims": 46,
+   "swSheetMetalBendNotesLayer": 89,
+   "swSheetMetalDescription": 115,
+   "swSolidBodiesBBoxDescriptionFirstSeparator": 112,
+   "swSolidBodiesBBoxDescriptionPrefix": 111,
+   "swSolidBodiesBBoxDescriptionSecondSeparator": 113,
+   "swSolidBodiesBBoxDescriptionSuffix": 114,
+   "swStructureSystemsFolder": 123,
+   "swVirtualComponentPrefixedit": 137,
+   "swWeldmentGenericCutlistID": 126,
+   "swWeldmentSheetmetalCutlistID": 125,
+   "swWeldmentStructureCutlistID": 124
+  },
+  "swUserPreferenceToggle_e": {
+   "sw3DPDFCompressLossyTessellation": 661,
+   "sw3MFAppearances": 636,
+   "sw3MFDecals": 638,
+   "sw3MFMaterials": 637,
+   "sw3MFShowInfoOnSave": 643,
+   "swAMFColors": 595,
+   "swAMFCompression": 593,
+   "swAMFMaterials": 594,
+   "swASMSLDPRT_ExcludeComponentsByBBoxVolume": 712,
+   "swASMSLDPRT_ExcludeComponentsByVisibility": 710,
+   "swASMSLDPRT_ExcludeIfToolboxComponents": 713,
+   "swASMSLDPRT_IncludeMassProperties": 716,
+   "swAbsChordalError": 829,
+   "swAbsEdgeLength": 831,
+   "swAbsNormalDeviation": 830,
+   "swAddDimensionsToArcEntity": 464,
+   "swAddDimensionsToCircleEntity": 465,
+   "swAddDimensionsToLineEntity": 462,
+   "swAddDimensionsToRectangleEntity": 463,
+   "swAddDimensionsToSketchEntity": 440,
+   "swAddDimensionsToSlotEntity": 466,
+   "swAddDrivenDimensions": 469,
+   "swAllowCreationOfReferencesExternalToModel": 750,
+   "swAlwaysUseDefaultTemplates": 111,
+   "swAnnotationDisplayHideDanglingDim": 154,
+   "swAssemblyAllowComponentMoveByDragging": 234,
+   "swAssemblyAllowCreationOfMisalignedMates": 678,
+   "swAssemblyAllowGraphicsComponent": 705,
+   "swAssemblyEnableCreationOfMatesUsingAI": 846,
+   "swAssemblyUpdateModelGraphicsWhenSavingFiles": 558,
+   "swAutoLoadPartsLightweight": 25,
+   "swAutoNormalToSketchMode": 477,
+   "swAutoResolveLightweightCompUponExpInFMTree": 834,
+   "swAutoSaveEnable": 319,
+   "swAutoScaleTextureSFDecalsToModelSize": 510,
+   "swAutoShowPropertyManager": 123,
+   "swAutoSizePropertyManager": 394,
+   "swAutoSyncSettingsToInclude_Customizations": 764,
+   "swAutoSyncSettingsToInclude_FileLocations": 763,
+   "swAutoSyncSettingsToInclude_SystemOptions": 762,
+   "swAutomaticDrawingViewUpdate": 90,
+   "swAutomaticDrawingViewUpdateDefault": 152,
+   "swAutomaticDrawingViewUpdateForceOff": 153,
+   "swAutomaticScaling3ViewDrawings": 86,
+   "swAutomaticSyncSettings": 761,
+   "swAutomaticallyPopupSelectionToolForPreciseLocation": 736,
+   "swBOMConfigurationAlignBottom": 147,
+   "swBOMConfigurationLocked": 144,
+   "swBOMConfigurationUseDocumentFont": 145,
+   "swBOMConfigurationUseSummaryInfo": 146,
+   "swBOMContentsDisplayAtTop": 148,
+   "swBOMControlIdFromAssembly": 149,
+   "swBOMControlMissingRows": 150,
+   "swBOMControlSplitTable": 151,
+   "swBackupAfterMeshOrRunSimulationStudy": 755,
+   "swBackupEnable": 320,
+   "swBackupRemoveEnable": 321,
+   "swBomTableDontAddQTYNextToConfigName": 289,
+   "swBomTableKeepMissingItems": 213,
+   "swBomTableShowConfigurationInBOMHeader_ForIndentedBOM": 726,
+   "swBomTableShowConfigurationInBOMHeader_ForPartOnlyBOM": 725,
+   "swBomTableShowConfigurationInBOMHeader_ForTopLevelOnlyBOM": 724,
+   "swBomTableShowCustomTextinBOMHeader_ForIndentedBOM": 723,
+   "swBomTableShowCustomTextinBOMHeader_ForPartOnlyBOM": 722,
+   "swBomTableShowCustomTextinBOMHeader_ForTopLevelOnlyBOM": 721,
+   "swBomTableStrikeThroughMissingItems": 214,
+   "swBreakAlignWithParent": 608,
+   "swCenterLineMarkCircular": 413,
+   "swCenterLineMarkEndsOnlyCircular": 415,
+   "swCenterLineMarkEndsOnlyLinear": 414,
+   "swCenterLineMarkLinear": 412,
+   "swCheckCrashSolutions": 706,
+   "swClearanceCreateFasteners": 389,
+   "swClearanceDisplayOption": 391,
+   "swClearanceIgnoreEqual": 387,
+   "swClearanceMakeTransparent": 390,
+   "swClearanceShowIgnored": 386,
+   "swClearanceSubAssyAsComp": 388,
+   "swCollabAddShortcutMenuItems": 231,
+   "swCollabAddTimeStampToComments": 652,
+   "swCollabCheckReadOnlyModifiedByOthers": 232,
+   "swCollabEnableMultiUser": 228,
+   "swCollabShowCommentsInPropertyManager": 653,
+   "swCollabTopDocsNoPromptOrSave": 227,
+   "swCollinearChainDimensionArrowHeadTermination": 796,
+   "swCollinearChainDimensionOffsetText": 795,
+   "swColorUseSelectedItemColorsSeedsPatterns": 550,
+   "swColorsGradientPartBackground": 68,
+   "swColorsMatchViewAndFeatureManagerBackground": 217,
+   "swColorsUseShadedEdgeColor": 199,
+   "swColorsUseSpecifiedEditColors": 139,
+   "swColorsWireframeHLRShadedSame": 260,
+   "swCombineCutlistItemsInBOM": 737,
+   "swCreateConfigurationTableOnOpen": 783,
+   "swDXFDontShowMap": 21,
+   "swDXFExportHiddenLayersOn": 452,
+   "swDXFExportHiddenLayersWarnIsOn": 453,
+   "swDXFHighQualityExport": 400,
+   "swDetachSegmentOnDragMode": 622,
+   "swDetailingAllUpperCase": 538,
+   "swDetailingAltLinearDimPrecisionLinkWithModel": 507,
+   "swDetailingAngDimensionsRemoveInsignificantZeros": 577,
+   "swDetailingAngularRunningDisplayAsChain": 502,
+   "swDetailingAngularRunningExtensionLineExtend": 5030,
+   "swDetailingAngularRunningRunBidirectionally": 504,
+   "swDetailingAnnotationApplyNewCTDepthArchForToNewParts": 782,
+   "swDetailingAnnotationShowTypeInThreadCallouts": 751,
+   "swDetailingAnnotationUseBentLeaders": 375,
+   "swDetailingAutoInsertBalloons": 247,
+   "swDetailingAutoInsertCenterLines": 190,
+   "swDetailingAutoInsertCenterMarks": 189,
+   "swDetailingAutoInsertCenterMarksForFillets": 309,
+   "swDetailingAutoInsertCenterMarksForFilletsAsm": 448,
+   "swDetailingAutoInsertCenterMarksForHoles": 308,
+   "swDetailingAutoInsertCenterMarksForHolesAsm": 447,
+   "swDetailingAutoInsertCenterMarksForSlots": 402,
+   "swDetailingAutoInsertCenterMarksForSlotsAsm": 449,
+   "swDetailingAutoInsertCosmeticThreadForHolesAsm": 807,
+   "swDetailingAutoInsertDimsMarkedForDrawing": 248,
+   "swDetailingAutoInsertDowelSymForHolesAsm": 500,
+   "swDetailingAutoInsertDowelSymForHolesPart": 499,
+   "swDetailingAutoInsertDowelSymbols": 522,
+   "swDetailingAutoInsertDowelSymbolsAsm": 523,
+   "swDetailingAutoUpdateBOM": 209,
+   "swDetailingAuxViewLabels_AboveView": 339,
+   "swDetailingAuxViewLabels_PerStandard": 244,
+   "swDetailingAuxViewLabels_Stacked": 245,
+   "swDetailingAuxView_IncludeLocationLabelsForNewViews": 600,
+   "swDetailingAuxView_RemoveSpaceInScale": 543,
+   "swDetailingAuxView_RotateClockwiseCounterclockwise": 545,
+   "swDetailingAuxView_RotateViewToHorizontalSheet": 544,
+   "swDetailingAuxView_SimplifiedDetailed": 541,
+   "swDetailingBalloonUseDocBentLeaderLength": 376,
+   "swDetailingBalloonsDisplayWithBentLeader": 143,
+   "swDetailingBorderDoubleLine": 628,
+   "swDetailingBorderShowColumns": 630,
+   "swDetailingBorderShowRows": 631,
+   "swDetailingBorderShowZoneDividers": 629,
+   "swDetailingCThreadDisplayHighQuality": 257,
+   "swDetailingCenterMarkScaleByViewScale": 613,
+   "swDetailingCenterMarkShowLines": 46,
+   "swDetailingCenterMarkUseCenterLine": 192,
+   "swDetailingCenterOfMassScaleByView": 528,
+   "swDetailingChainDimensionAddLastReferenceDimension": 753,
+   "swDetailingChainDimensionAddOverallDimensions": 752,
+   "swDetailingConnectionLinesHolePatternsCenterMarks": 599,
+   "swDetailingDatumsAnchorFilled": 383,
+   "swDetailingDatumsAnchorShoulder": 384,
+   "swDetailingDetailViewLabels_AboveView": 337,
+   "swDetailingDetailViewLabels_PerStandard": 240,
+   "swDetailingDetailViewLabels_ScaleForJaggedOutline": 655,
+   "swDetailingDetailViewLabels_Stacked": 241,
+   "swDetailingDetailView_IncludeLocationLabelsForNewViews": 601,
+   "swDetailingDetailView_RemoveSpaceInScale": 562,
+   "swDetailingDiameterForeshortenedAutomatic": 623,
+   "swDetailingDimANSIBentLeader": 251,
+   "swDetailingDimBreakAroundArrow": 155,
+   "swDetailingDimLeaderOverrideStandard": 53,
+   "swDetailingDimOffsetText": 239,
+   "swDetailingDimensionsAngularToleranceUseParentheses": 187,
+   "swDetailingDimensionsToleranceFitTolUseDimensionFont": 188,
+   "swDetailingDimensionsToleranceInwardRounding": 579,
+   "swDetailingDimensionsToleranceUseDimensionFont": 157,
+   "swDetailingDimensionsToleranceUseParentheses": 156,
+   "swDetailingDimsApplyUpdatedRules": 501,
+   "swDetailingDimsAutoJogAngularRunning": 505,
+   "swDetailingDimsAutoJogOrdinates": 259,
+   "swDetailingDimsCenterText": 50,
+   "swDetailingDimsFollowDimXpertLayout": 359,
+   "swDetailingDimsPrefixInsideBasicTolBox": 258,
+   "swDetailingDimsShowBroken": 336,
+   "swDetailingDimsShowLeadingZeros": 489,
+   "swDetailingDimsShowParenthesisByDefault": 48,
+   "swDetailingDimsSnapTextToGrid": 49,
+   "swDetailingDisplayAlternateSection": 45,
+   "swDetailingDisplayDatumsPer1982": 44,
+   "swDetailingDisplayDualBasicDimensionInOneBox": 509,
+   "swDetailingDisplaySFSymbolsPer2002": 222,
+   "swDetailingDisplayWithBrokenLeaders": 42,
+   "swDetailingDualDimensions": 43,
+   "swDetailingFixedSizeWeldSymbol": 47,
+   "swDetailingGtolUseDocBentLeaderLength": 377,
+   "swDetailingHighlightElements": 537,
+   "swDetailingImportEntireAssemblyAnnotations": 362,
+   "swDetailingLinearDimPrecisionLinkWithModel": 506,
+   "swDetailingLinearForeshortenedAutomatic": 621,
+   "swDetailingLinkParentViewConfiguration": 454,
+   "swDetailingLocationLabelAddSameSheetNumber": 598,
+   "swDetailingMiscView_AboveView": 535,
+   "swDetailingMiscView_AddViewLabelOnViewCreation": 536,
+   "swDetailingMiscView_DisplayLabelAboveView": 565,
+   "swDetailingMiscView_PerStandard": 534,
+   "swDetailingMiscView_RemoveSpaceInScale": 539,
+   "swDetailingModeIncludeStandardViewsInViewPalette": 780,
+   "swDetailingModeSaveModelData": 779,
+   "swDetailingNoDimSpecificOptionSpecified": 580,
+   "swDetailingNoteUseDocBentLeaderLength": 378,
+   "swDetailingNotesDisplayWithBentLeader": 54,
+   "swDetailingNotesLeaderJustificationSnapping": 401,
+   "swDetailingOrdinateDisplayAsChain": 382,
+   "swDetailingOrthoViewLabelsEnableShow": 443,
+   "swDetailingOrthoViewLabels_AboveView": 442,
+   "swDetailingOrthoViewLabels_PerStandard": 441,
+   "swDetailingOrthoView_AddViewLabelOnViewCreation": 559,
+   "swDetailingOrthoView_DisplayLabelAboveView": 567,
+   "swDetailingOrthoView_RemoveSpaceInScale": 560,
+   "swDetailingRadialDimsArrowsFollowText": 52,
+   "swDetailingRadialDimsDisplay2ndOutsideArrow": 51,
+   "swDetailingRadialDimsDisplayNearSideMessages": 651,
+   "swDetailingRadialDimsDisplayWithSolidLeader": 519,
+   "swDetailingSFSymbolUseDocBentLeaderLength": 379,
+   "swDetailingScaleForJaggedStyle": 654,
+   "swDetailingScaleWithDimHeight": 310,
+   "swDetailingScaleWithSectionTextHeight": 311,
+   "swDetailingSectionHideShoulders": 494,
+   "swDetailingSectionViewLabels_AboveView": 338,
+   "swDetailingSectionViewLabels_PerStandard": 242,
+   "swDetailingSectionViewLabels_Stacked": 243,
+   "swDetailingSectionView_IncludeLocationLabelsForNewViews": 602,
+   "swDetailingSectionView_RemoveSpaceInScale": 549,
+   "swDetailingShowDimensionUnits": 445,
+   "swDetailingShowDualDimensionUnits": 380,
+   "swDetailingShowHaloAroundAnnotation": 361,
+   "swDetailingShowPeriodWithBorders": 625,
+   "swDetailingShowUnitsForDualDisplay": 526,
+   "swDetailingSplitDualDimensions": 561,
+   "swDetailingSplitTextDualDimensions": 566,
+   "swDetailingSplitWhenTextIsSolidLeaderAligned": 555,
+   "swDetailingTablesUseTemplateSettings": 408,
+   "swDimOverriddenHighlight": 799,
+   "swDimensionsExtensionLineStyleSameAsLeader": 551,
+   "swDisableDerivedConfigurations": 586,
+   "swDisableWeldmentConfigStrings": 373,
+   "swDispDimXpertDimOnTopOfModel": 798,
+   "swDisplayAllAnnotations": 197,
+   "swDisplayAllSplineHandles": 233,
+   "swDisplayAmbientOcclusionShadows": 485,
+   "swDisplayAnnotations": 31,
+   "swDisplayAnnotationsUseAssemblySettings": 34,
+   "swDisplayArcCenterPoints": 1,
+   "swDisplayAxes": 4,
+   "swDisplayBendLines": 771,
+   "swDisplayCameraFOVBox": 370,
+   "swDisplayCameras": 314,
+   "swDisplayCartoon": 813,
+   "swDisplayCenterOfMassSymbol": 529,
+   "swDisplayCompAnnotations": 575,
+   "swDisplayComponentDimXpertAnnotations": 685,
+   "swDisplayComponentEnvelopes": 802,
+   "swDisplayCoordSystems": 13,
+   "swDisplayCosmeticThreads": 41,
+   "swDisplayCounterpartLocationLabel": 640,
+   "swDisplayCurves": 195,
+   "swDisplayDataMarkNewConfig": 749,
+   "swDisplayDatumCoordSystems": 618,
+   "swDisplayDatumTargets": 40,
+   "swDisplayDatums": 39,
+   "swDisplayDecals": 662,
+   "swDisplayDimXpertDimensions": 360,
+   "swDisplayDimensionsFlatToScreen": 332,
+   "swDisplayDspbrAppearances": 847,
+   "swDisplayEnableSelectionThroughTransparency": 204,
+   "swDisplayEntityPoints": 2,
+   "swDisplayEquationIds": 670,
+   "swDisplayFeatureDimensions": 32,
+   "swDisplayGeometricTolerances": 36,
+   "swDisplayGraphicsComponents": 675,
+   "swDisplayLights": 313,
+   "swDisplayLiveSections": 374,
+   "swDisplayMarkups": 803,
+   "swDisplayMeshBREPFacetFins": 788,
+   "swDisplayMissingRefsWhenEditFeature": 356,
+   "swDisplayMotionSymbol": 804,
+   "swDisplayNotes": 35,
+   "swDisplayNotesFlatToScreen": 355,
+   "swDisplayOnlyInViewOfCreation": 56,
+   "swDisplayOrigins": 6,
+   "swDisplayPartingLines": 663,
+   "swDisplayPatternInformationTooltips": 557,
+   "swDisplayPlaneSections": 436,
+   "swDisplayPlanes": 5,
+   "swDisplayRealViewGraphics": 814,
+   "swDisplayReferenceDimensions": 33,
+   "swDisplayReferencePoints": 19,
+   "swDisplayReferencePoints2": 219,
+   "swDisplayReferenceTriad": 205,
+   "swDisplayRelationsShowPropertyManager": 306,
+   "swDisplayRoutePoints": 19,
+   "swDisplayScrollbarsInGraphicsViewDrawings": 731,
+   "swDisplayScrollbarsInGraphicsViewPartsAndAssemblies": 732,
+   "swDisplayShadedCosmeticThreads": 230,
+   "swDisplayShadowsInShadedMode": 131,
+   "swDisplaySimulationSymbol": 437,
+   "swDisplaySketchPlanes": 664,
+   "swDisplaySketches": 196,
+   "swDisplaySpeedpakGraphicsCircle": 512,
+   "swDisplaySurfaceFinishSymbols": 37,
+   "swDisplayTempAxesOnMouseHover": 785,
+   "swDisplayTemporaryAxes": 7,
+   "swDisplayTextAtSameSizeAlways": 55,
+   "swDisplayTopLevelEnvelopes": 801,
+   "swDisplayVirtualSharps": 29,
+   "swDisplayWeldBead": 665,
+   "swDisplayWeldSymbols": 38,
+   "swDoNotShowConfigOrDisplayStateName": 841,
+   "swDontCopyQTYColumnNameFromTemplate": 223,
+   "swDoublePrimeMark": 410,
+   "swDraftQualityAmbientOcclusion": 486,
+   "swDraftingStandardAllUppercaseForDimensionsAndHoleCallouts": 754,
+   "swDraftingStandardAllUppercaseForTable": 676,
+   "swDraftingStandardUppercase": 552,
+   "swDrawingAutoSpaceDimsOnDelete": 407,
+   "swDrawingAutomaticBomUpdate": 87,
+   "swDrawingAutomaticModelDimPlacement": 84,
+   "swDrawingCreateDetailAsCircle": 89,
+   "swDrawingDetailInferCenter": 92,
+   "swDrawingDetailInferCorner": 91,
+   "swDrawingDisableNoteDimensionInference": 365,
+   "swDrawingDisableNoteMergeWhenDragging": 481,
+   "swDrawingDisableSheetFormatEdits": 857,
+   "swDrawingDisallowCreationOfMirrorViews": 851,
+   "swDrawingDisplayArcCenterPoints": 263,
+   "swDrawingDisplayEntityPoints": 264,
+   "swDrawingDisplaySketchHatchBehindGeometry": 518,
+   "swDrawingDisplaySketchPicturesOnSheetBehindGeometry": 525,
+   "swDrawingDisplayViewBorders": 85,
+   "swDrawingEliminateDuplicateDimsOnInsert": 133,
+   "swDrawingEliminateDuplicateModelNotesOnInsert": 480,
+   "swDrawingEnableSymbolAddingNewRevision": 605,
+   "swDrawingHideEnds": 411,
+   "swDrawingMarkAllDimensionsForDrawing": 352,
+   "swDrawingOpenInDetailingMode": 805,
+   "swDrawingPrintBreaklinesInBrokenView": 265,
+   "swDrawingReuseViewLettersFromDeletedAuxilary": 482,
+   "swDrawingSaveShadedData": 211,
+   "swDrawingSelectHiddenEntities": 88,
+   "swDrawingSheetBackgroundAsPicture": 354,
+   "swDrawingSheetsContinueColumnIteration": 604,
+   "swDrawingSheetsListNumFirstInZoneCallout": 603,
+   "swDrawingSheetsMatchCustomPropVals": 614,
+   "swDrawingSheetsUseDifferentSheetFormat": 533,
+   "swDrawingShowSheetFormatDialog": 353,
+   "swDrawingTurnOffAutomaticSolveModeAndUndo": 692,
+   "swDrawingViewAutoHideComponents": 135,
+   "swDrawingViewShowContentsWhileDragging": 93,
+   "swDrawingViewSmoothDynamicMotion": 132,
+   "swDrawingsDefaultDisplayTypeFastHLRHLV": 206,
+   "swDrawingsDefaultDisplayTypeHLREdgeQualityWhenShaded": 532,
+   "swDrawingsDefaultDisplayTypeHLREdgesWhenShaded": 207,
+   "swDxfAllSheetsToPaperSpace": 456,
+   "swDxfEndPointMerge": 316,
+   "swDxfExportAllSheetsToPaperSpace": 484,
+   "swDxfExportSplinesAsSplines": 358,
+   "swDxfExportViewAsBlock": 806,
+   "swDxfMapping": 8,
+   "swDxfUseSolidworksLayers": 305,
+   "swDynamicDrawingViewActivation": 24,
+   "swDynamicReferenceVisualization_Child": 635,
+   "swDynamicReferenceVisualization_Parent": 634,
+   "swEDrawingsCompression": 160,
+   "swEDrawingsExportSTLOkay": 221,
+   "swEDrawingsIncludeLayersNotToPrint": 582,
+   "swEDrawingsOkayToMeasure": 212,
+   "swEDrawingsSaveAnimationOkay": 224,
+   "swEDrawingsSaveAnimationRecalculate": 367,
+   "swEDrawingsSaveAnimationToAllConfigs": 366,
+   "swEDrawingsSaveBOM": 385,
+   "swEDrawingsSaveShadedDataInDrawings": 218,
+   "swEdgeQualityShadedEdgeViews": 546,
+   "swEdgeQualityWireframeHiddenViews": 553,
+   "swEdgesAntiAlias": 127,
+   "swEdgesDefaultBulkSelection": 556,
+   "swEdgesDefaultBulkSelection2": 789,
+   "swEdgesDisplayShadedPlanes": 136,
+   "swEdgesDynamicHighlight": 119,
+   "swEdgesHiddenEdgeSelectionInHLR": 116,
+   "swEdgesHiddenEdgeSelectionInWireframe": 115,
+   "swEdgesHighQualityDisplay": 120,
+   "swEdgesHighlightFeatureEdges": 118,
+   "swEdgesOpenEdgesDifferentColor": 121,
+   "swEdgesRepaintAfterSelectionInHLR": 117,
+   "swEdgesShadedEdgesDifferentColor": 126,
+   "swEdgesShadedModeDisplayOptimizeForThinParts": 563,
+   "swEdit3DPDFTemplate": 727,
+   "swEditDesignTableInSeparateWindow": 80,
+   "swEditMacroAfterRecord": 261,
+   "swEditNameWithSlowDoubleClick": 738,
+   "swEnable3DEXPERIENCEFileCompatibilityUpdate": 768,
+   "swEnable3DEXPERIENCEIntegration": 765,
+   "swEnableAllowCosmeticThreadsUpgrade": 718,
+   "swEnableConfirmationCorner": 122,
+   "swEnableInterfDetMultiThread": 854,
+   "swEnableInterfDetProgressDlg": 850,
+   "swEnableMouseGestures": 417,
+   "swEnablePerformanceEmail": 141,
+   "swEnablePerformanceFeedback": 330,
+   "swEnablePerformancePipeline": 745,
+   "swEnablePropertyManager": 81,
+   "swEnableSaveToVersion": 855,
+   "swEnableSoundsForSolidWorksEvents": 515,
+   "swEnableVSTAVersion3": 683,
+   "swEnhanceSmallFaceSelectionPrecision": 596,
+   "swExportVrmlAllComponentsInSingleFile": 246,
+   "swExtRefAutoGenNames": 17,
+   "swExtRefExcludeActiveFoldersAndRecentSaveLocations": 645,
+   "swExtRefForceSaveToCurrentVersion": 784,
+   "swExtRefIncludeSubFolders": 644,
+   "swExtRefLoadRefDocsInMemory": 641,
+   "swExtRefMultipleContexts": 16,
+   "swExtRefNoPromptOrSave": 15,
+   "swExtRefOpenReadOnly": 14,
+   "swExtRefShowXInFeatureTree": 470,
+   "swExtRefUpdateCompNames": 18,
+   "swExternalReferencesDisable": 282,
+   "swFamilyTableDimName": 856,
+   "swFeatureManagerDynamicHighlight": 67,
+   "swFeatureManagerEnablePreviewHiddenComponents": 656,
+   "swFeatureManagerEnableRenamingComponent": 633,
+   "swFeatureManagerEnableTreeFilter": 483,
+   "swFeatureManagerEnsureVisible": 64,
+   "swFeatureManagerKeyboardNavigation": 66,
+   "swFeatureManagerNameFeatureWhenCreated": 65,
+   "swFeatureManagerShowTranslatedNameInFMTree": 760,
+   "swFeatureManagerTransparentFlyout": 335,
+   "swFileExplorerShowHiddenReferencedDocuments": 287,
+   "swFileExplorerShowMyComputer": 284,
+   "swFileExplorerShowMyDocuments": 283,
+   "swFileExplorerShowMyNetworkPlaces": 285,
+   "swFileExplorerShowRecentDocuments": 286,
+   "swFileExplorerShowSamples": 288,
+   "swFlatPatternOpt_CornerTreatment": 422,
+   "swFlatPatternOpt_DisableSplitters": 457,
+   "swFlatPatternOpt_ShowFixedFace": 476,
+   "swFlatPatternOpt_ShowGrainDirection": 475,
+   "swFlatPatternOpt_SimplifyBends": 421,
+   "swFlatPatternOpt_WhenFlattenedShowCenters": 460,
+   "swFlatPatternOpt_WhenFlattenedShowGussetCenters": 588,
+   "swFlatPatternOpt_WhenFlattenedShowGussetProfiles": 587,
+   "swFlatPatternOpt_WhenFlattenedShowProfiles": 459,
+   "swFlatPatternOpt_WhenFlattenedShowPunches": 458,
+   "swForceEnableImportDiagnosis": 639,
+   "swFourViewportProjectionType": 300,
+   "swFullyConstrainedSketchMode": 11,
+   "swGenerateCutlistIDsInDocUnits": 833,
+   "swGridAutomaticScaling": 59,
+   "swGridDisplay": 57,
+   "swGridDisplayDashed": 58,
+   "swHardwareAccSilhouetteEdges": 797,
+   "swHideShowSketchDimensions": 616,
+   "swHideUnitsOfLengthValues": 349,
+   "swHoleTableAddNewAtEnd": 420,
+   "swHoleTableAutomaticUpdate": 238,
+   "swHoleTableCombineSameSize": 236,
+   "swHoleTableCombineTags": 235,
+   "swHoleTableHoleCentersVisible": 237,
+   "swHoleTableReuseDeleted": 419,
+   "swHoleTableShowAnsiInchSize": 490,
+   "swIFCCustomPropsPreference": 668,
+   "swIFCExportUsePropertySetMappingFile": 810,
+   "swIFCMaterialsMassPropertiesPreference": 669,
+   "swIFCOmniClassPreference": 666,
+   "swIFCUniClass2Preference": 667,
+   "swIGESComponentsIntoOneFile": 109,
+   "swIGESDuplicateEntities": 106,
+   "swIGESExportAsWireframe": 186,
+   "swIGESExportFreeCurves": 185,
+   "swIGESExportSketchEntities": 108,
+   "swIGESExportSolidAndSurface": 184,
+   "swIGESExportSplitPeriodic": 568,
+   "swIGESFlattenAssemHierarchy": 110,
+   "swIGESHighTrimCurveAccuracy": 107,
+   "swIGESImportShowLevel": 216,
+   "swIGESNurbsSetting": 27,
+   "swIGESStandardSetting": 26,
+   "swIgnoreConstructionEntity": 708,
+   "swIgnoreFeatureColors": 3,
+   "swImageQualityApplyToAllReferencedPartDoc": 158,
+   "swImageQualitySaveTesselationWithPartDoc": 255,
+   "swImageQualityUseHighQualityEdgeSize": 210,
+   "swImageQualityUseOldTangentEdgeDisplay": 439,
+   "swImageQualityWireframeHighCurveQuality": 527,
+   "swImageQualityZoomToFitForPreviewImages": 404,
+   "swImport2dCurvesAs2dSketch": 163,
+   "swImportAssemblyHybrid": 853,
+   "swImportAutoRunImportDiagnostics": 291,
+   "swImportAutoRunImportDiagnosticsPersist": 290,
+   "swImportCustomProperties": 699,
+   "swImportDissolveTopLevelAssemblyOnOpen": 701,
+   "swImportDoclessModelInAssem": 468,
+   "swImportDxfDimsToPartSketch": 318,
+   "swImportFreeCurves": 162,
+   "swImportIDFAddDrilledHoles": 301,
+   "swImportIDFReverseUndersideComponents": 302,
+   "swImportIgnoreHiddenEntities": 702,
+   "swImportMaterialProperties": 700,
+   "swImportMultBodyAsPartData": 220,
+   "swImportNeutralAnalyticalConversion": 769,
+   "swImportNeutralReferencePlane": 688,
+   "swImportNeutralRunDiagnostics": 690,
+   "swImportNeutral_AttributesAndProperties": 689,
+   "swImportNeutral_FreeCurvesAndPoints": 687,
+   "swImportNeutral_SolidandSurface": 686,
+   "swImportPSEnableTemplates": 852,
+   "swImportPSIdenticalBodiesAsInstances": 858,
+   "swImportReferenceAxis": 697,
+   "swImportReferencePlane": 696,
+   "swImportSLDXMLImportAssemblyMatesData": 606,
+   "swImportSLDXMLImportMechanismSketchObjectsAsBlocks": 592,
+   "swImportSLDXMLImportSketchData": 591,
+   "swImportSolidBody": 694,
+   "swImportSolidSurface": 161,
+   "swImportStepConfigData": 183,
+   "swImportStlVrmlTextureInformation": 303,
+   "swImportSurfaceBody": 695,
+   "swImportToolBodiesFromUGNX": 703,
+   "swImportUGToolBodies": 304,
+   "swImportUnconsumedSketchesAndCurves": 698,
+   "swIncludeDataForDelmia": 756,
+   "swIncludeDocumentsOpenedFromOtherDocuments": 734,
+   "swIncludePMI": 704,
+   "swIncludeSketchData": 776,
+   "swIncludeSubfoldersForDrawingsSearchInPackAndGo": 735,
+   "swIncontextFeatureHolderVisibility": 124,
+   "swInputDimValOnCreate": 10,
+   "swInsertComponentForNewAssembly": 226,
+   "swInsertViewForNewDrawing": 225,
+   "swLargeAsmModeAlwaysGenerateCurvature": 182,
+   "swLargeAsmModeAntiAliasEdgesFastMode": 173,
+   "swLargeAsmModeAutoCheckUpdateAllComponents": 511,
+   "swLargeAsmModeAutoHideCompsDrawViewCreation": 180,
+   "swLargeAsmModeAutoLoadLightweight": 166,
+   "swLargeAsmModeAutoRecover": 168,
+   "swLargeAsmModeDismissAutoUpdate": 495,
+   "swLargeAsmModeDrawingAutoLoadModels": 181,
+   "swLargeAsmModeDrawingHLREdgesWhenShaded": 179,
+   "swLargeAsmModeDynHighlightFeatureMgr": 171,
+   "swLargeAsmModeDynHighlightGraphicsView": 172,
+   "swLargeAsmModeEnabled": 297,
+   "swLargeAsmModeHideAllItems": 170,
+   "swLargeAsmModeImageQualityPerfomance": 660,
+   "swLargeAsmModePreviewHiddenComponent": 658,
+   "swLargeAsmModeRemoveDetail": 169,
+   "swLargeAsmModeShadowsShadedMode": 174,
+   "swLargeAsmModeShowContentsDragDrawView": 177,
+   "swLargeAsmModeSmoothDynamicMotionDrawView": 178,
+   "swLargeAsmModeSuspendAutoRebuild": 298,
+   "swLargeAsmModeTransparencyDynamicViewMode": 176,
+   "swLargeAsmModeTransparencyNormalViewMode": 175,
+   "swLargeAsmModeUpdateMassPropsOnSave": 167,
+   "swLargeAsmModeUseHLREdgesInShaded": 299,
+   "swLargeAsmModeUseLargeDesignReview": 471,
+   "swLargeAsmModeVerificationOnRebuild": 659,
+   "swLoadEnvelopeLightweight": 492,
+   "swLoadEnvelopeReadOnly": 493,
+   "swLockRecentDocumentsList": 455,
+   "swLockRotationConcentricMates": 709,
+   "swMagMatePreAlign": 671,
+   "swMakeFirstSelectionTransparentInMateDialog": 619,
+   "swMakeTrimEntityConstruction": 707,
+   "swMatchConfigurationNames": 620,
+   "swMaterialPropertySolidFill": 193,
+   "swMaximizeDocumentOnOpen": 78,
+   "swMultiCAD_3DInterconnectLinksFlag": 793,
+   "swMultiCAD_3DInterconnectMaintainLinks": 791,
+   "swMultiCAD_3DInterconnectManualBreakLink": 792,
+   "swMultiCAD_ApplyOnlyToParts": 758,
+   "swMultiCAD_CreateNewComponentsAsExternalFiles": 759,
+   "swMultiCAD_Enable3DInterconnect": 691,
+   "swNoteParagraphAutoNumbering": 607,
+   "swNoteZoomToFit": 809,
+   "swNotifySNLNotObtainedForEDrawingsSave": 202,
+   "swOneConfigOnlyTopLevelBom": 254,
+   "swOpenLastUsedDocumentAtStart": 74,
+   "swOptimizeMatePlacement": 672,
+   "swOverrideQuantityColumnName": 393,
+   "swOverrideTreeDisplaySysSettings": 836,
+   "swPDFExportEmbedFonts": 324,
+   "swPDFExportHighQuality": 325,
+   "swPDFExportInColor": 323,
+   "swPDFExportIncludeDrawingsPaperColor": 773,
+   "swPDFExportIncludeLayersNotToPrint": 581,
+   "swPDFExportPrintHeaderFooter": 326,
+   "swPDFExportShadedEdgesHighQuality": 720,
+   "swPDFExportUseCurrentPrintLineWeights": 327,
+   "swPDFViewOnSave": 617,
+   "swPLYBinaryFormat": 728,
+   "swPLYIncludeColors": 730,
+   "swPLYPreview": 729,
+   "swPMIOverwriteColor": 821,
+   "swPageSetupHighQuality": 345,
+   "swPageSetupPrinterDrawingScaleToFit": 129,
+   "swPageSetupPrinterPartAsmPrintWindow": 130,
+   "swPageSetupPrinterUsePrinterMargin": 128,
+   "swPageSetupScaleDraftEdges": 571,
+   "swPartDimXpertBlockTolerance": 424,
+   "swPartDimXpertChainHoleDimensionChain": 426,
+   "swPartDimXpertChainPocketDimensionChain": 427,
+   "swPartDimXpertDisplayEliminateDuplicates": 434,
+   "swPartDimXpertDisplayShowInstanceCount": 435,
+   "swPartDimXpertGeometricApplyMMC": 428,
+   "swPartDimXpertGeometricBasicDimensionChain": 430,
+   "swPartDimXpertGeometricCreateBasicDimension": 429,
+   "swPartDimXpertGeometricPositionAtMMC": 431,
+   "swPartDimXpertGeometricPositionComposite": 432,
+   "swPartDimXpertGeometricSurfaceProfileComposite": 433,
+   "swPartDimXpertLocationInclinedPlane": 425,
+   "swPartExportFlatPattern": 418,
+   "swPdfIncludeBookmarks": 673,
+   "swPerformanceAlwaysGenerateCurvature": 104,
+   "swPerformanceAlwaysResolveSubassemblies": 333,
+   "swPerformanceDynamicUpdateOnMove": 103,
+   "swPerformancePreviewDuringOpen": 317,
+   "swPerformanceRemoveDetailDuringZoomPanRotate": 203,
+   "swPerformanceSave": 208,
+   "swPerformanceSheetMetalIgnoreSelfIntersect": 281,
+   "swPerformanceVerifyOnRebuild": 102,
+   "swPerformanceWin95ZoomClipping": 105,
+   "swPlaneDisplayShowEdges": 137,
+   "swPlaneDisplayShowIntersections": 138,
+   "swPointAxisCoordSystemHideNames": 632,
+   "swPreciseRenderingOfOverlappingGeometry": 416,
+   "swPreserveRedundantGeometry": 340,
+   "swPrintBackground": 159,
+   "swPrintGrid": 610,
+   "swPrintZoneLines": 611,
+   "swPromptForAutoMateFlip": 368,
+   "swPunchTableCombineSameSize": 474,
+   "swPunchTableCombineTags": 473,
+   "swPurgeAllBodiesForNonActiveConfigurations": 521,
+   "swQuickTipsAssembly": 293,
+   "swQuickTipsDrawing": 294,
+   "swQuickTipsPart": 292,
+   "swQuickViewTransparencyDynamic": 488,
+   "swQuickViewTransparencyEnabled": 487,
+   "swRapidDraftPrintOutOfSynchWaterMark": 134,
+   "swRebuildSaveNewConfig": 569,
+   "swReferenceInContextOfTopLevelAssembly": 747,
+   "swReferenceOnlyEnvelopeComponentType": 746,
+   "swReferenceTriadUseAlternateLabels": 307,
+   "swRevisionTableUpdateAllLabels": 215,
+   "swSATExportFaceEdgeProps": 399,
+   "swSATExportMultLumpsToSingleBody": 423,
+   "swSATExportSplitPeriodic": 398,
+   "swSMGEnableHealing": 832,
+   "swSMGExportAsBodies": 826,
+   "swSMGExportFreeFaces": 827,
+   "swSMGExportHiddenCompNOSHOW": 828,
+   "swSMGExportInstanceNames": 823,
+   "swSMGExportMetaProps": 824,
+   "swSMGExportSWAppearance": 817,
+   "swSMGExportSWAssemEnvelope": 816,
+   "swSMGExportSWBOM": 815,
+   "swSMGExportSWDecals": 818,
+   "swSMGExportSWExplodedAndSavedViews": 819,
+   "swSMGExportSWPMI": 820,
+   "swSMGMergeFileIntoOneActorPerPart": 822,
+   "swSMGOverloadAssemTreeNames": 825,
+   "swSTLBinaryFormat": 69,
+   "swSTLCheckForInterference": 73,
+   "swSTLComponentsIntoOneFile": 72,
+   "swSTLDontTranslateToPositive": 71,
+   "swSTLPreview": 191,
+   "swSTLShowInfoOnSave": 70,
+   "swSaveAsmAsPartPreserveIDs": 615,
+   "swSaveBackupFilesInSameLocationAsOriginal": 201,
+   "swSaveEModelData": 194,
+   "swSaveFileProperties": 774,
+   "swSaveFilePropertiesForEachComp": 775,
+   "swSaveNewComponentsToExternalFile": 409,
+   "swSaveReminderAutoDismissEnable": 524,
+   "swSaveReminderEnable": 322,
+   "swSaveWithoutCostingData": 491,
+   "swScaleSketchOnFirstDimension": 642,
+   "swSearchDissectionScheduleDaily": 517,
+   "swSearchIncludeContentCentral": 363,
+   "swSearchShowSolidWorksSearchBox": 516,
+   "swSearchWhileTyping": 357,
+   "swSecondaryComponentDescription": 837,
+   "swSecondaryConfigurationDescription": 839,
+   "swSecondaryConfigurationName": 838,
+   "swSecondaryEnterpriseItemNumber": 843,
+   "swSecondaryPhysicalProductDescription": 842,
+   "swSeeThroughTransparentComponents": 812,
+   "swShadedSketchContours": 650,
+   "swSheetMetalBendNotesLeaderJustificationSnapping": 514,
+   "swSheetMetalBendNotesUseDocLeaderLength": 513,
+   "swSheetMetalBodiesDescriptionUseDefault": 681,
+   "swSheetMetalDimensionFlangeSketch": 811,
+   "swSheetMetalMBDDisplaySheetMetalBendNotes": 739,
+   "swSheetMetalMBDFormat": 744,
+   "swSheetMetalMBDLeaderJustificationSnapping": 741,
+   "swSheetMetalMBDShowFixedFace": 742,
+   "swSheetMetalMBDShowGrainDirection": 743,
+   "swSheetMetalMBDUseDocumentLeaderLength": 740,
+   "swSheetMetalOverrideTemplateAllowance": 647,
+   "swSheetMetalOverrideTemplateParam": 646,
+   "swSheetMetalOverrideTemplateRelief": 648,
+   "swSheetMetalUseMaterial": 719,
+   "swShowAnnotationInAnnotationViews": 609,
+   "swShowBreadcrumbsAtMousePointer": 733,
+   "swShowBreadcrumbsOnSelection": 624,
+   "swShowCADAndOtherConfig3dexpIntegration": 767,
+   "swShowCADFamilyConfigOnly3dexpIntegration": 766,
+   "swShowDimensionNames": 76,
+   "swShowDismissedMessagesIconInStatusBar": 848,
+   "swShowDrawingViewPalette": 331,
+   "swShowErrorsEveryRebuild": 77,
+   "swShowMateReferenceErrors": 578,
+   "swShowNewsFeedsInTaskPane": 350,
+   "swShowRefGeomName": 113,
+   "swShowSheetMetalBendNotes": 256,
+   "swShowToolboxFavoritesFolder": 612,
+   "swShowZoneLines": 576,
+   "swSingleCommandPerPick": 75,
+   "swSketchAcceptNumericInput": 372,
+   "swSketchAddConstLineDiagonalType": 585,
+   "swSketchAddConstToRectEntity": 584,
+   "swSketchAlternateSplineCreation": 94,
+   "swSketchAutomaticRelations": 9,
+   "swSketchCreateDimensionOnlyWhenEntered": 520,
+   "swSketchCreateSketchOnNewPart": 97,
+   "swSketchDisplayPlaneWhenShaded": 99,
+   "swSketchInferFromModel": 95,
+   "swSketchInference": 249,
+   "swSketchLineLengthVirtualSharp3d": 295,
+   "swSketchNoSolveMove": 250,
+   "swSketchOverdefiningDimsPromptToSetState": 100,
+   "swSketchOverdefiningDimsSetDrivenByDefault": 101,
+   "swSketchOverrideDimensionsOnDrag": 98,
+   "swSketchPreviewDimensionOnSelect": 794,
+   "swSketchPromptToCloseSketch": 96,
+   "swSketchShadowDrag": 328,
+   "swSketchShowSplineControlPolygon": 296,
+   "swSketchShowSplineOuterComb": 346,
+   "swSketchSnapToGridIfDisplayed": 279,
+   "swSketchSnapsAngle": 280,
+   "swSketchSnapsCenterPoints": 267,
+   "swSketchSnapsGrid": 278,
+   "swSketchSnapsHVLines": 275,
+   "swSketchSnapsHVPoints": 276,
+   "swSketchSnapsIntersections": 270,
+   "swSketchSnapsLength": 277,
+   "swSketchSnapsMidPoints": 268,
+   "swSketchSnapsNearest": 271,
+   "swSketchSnapsParallel": 274,
+   "swSketchSnapsPerpendicular": 273,
+   "swSketchSnapsPoints": 266,
+   "swSketchSnapsQuadrantPoints": 269,
+   "swSketchSnapsTangent": 272,
+   "swSketchSuppressedDimProfileErrorOption": 800,
+   "swSketchTurnOffAutomaticSolveModeAndUndo": 693,
+   "swSnapOnlyIfGridDisplayed": 142,
+   "swSnapToAngle": 61,
+   "swSnapToPoints": 60,
+   "swSolidBBoxDescriptionUseDefault": 680,
+   "swSpeedpakUpdateSlider": 808,
+   "swStepExport3DCurveFeatures": 497,
+   "swStepExportAppearances": 787,
+   "swStepExportAtomicSave": 786,
+   "swStepExportConfigurationData": 403,
+   "swStepExportFaceEdgeProps": 397,
+   "swStepExportSplitPeriodic": 396,
+   "swStopDebuggingVstaOnExit": 392,
+   "swStoreImagesWithModel": 438,
+   "swStoreOLEImagesWithModel": 781,
+   "swSystemNotificationHideGraphicsNotification": 778,
+   "swTIFExportIncludeDrawingsPaperColor": 772,
+   "swTIFIncludeLayersNotToPrint": 583,
+   "swTableHoleDualDimensionDisplay": 450,
+   "swTableHoleShowUnitsForDualDisplay": 451,
+   "swTablePunchDualDimensionsDisplay": 479,
+   "swTablePunchShowUnitsForDualDisplay": 472,
+   "swTertiaryDisplayStateName": 840,
+   "swTertiaryFileTitle": 844,
+   "swTertiaryRevision": 845,
+   "swTextSizeUseOperatingSystemScale": 570,
+   "swThumbnailGraphics": 22,
+   "swTiffPrintAllSheets": 405,
+   "swTiffPrintPadText": 530,
+   "swTiffPrintScaleToFit": 28,
+   "swTiffPrintUseSheetSize": 406,
+   "swTransferHoleWizardSizeComboBoxSettings": 677,
+   "swTranslateNameAttribFromKernelBody": 341,
+   "swTransparencyHighQualityDynamic": 125,
+   "swUnitsDualLinearFeetAndInchesFormat": 253,
+   "swUnitsDualLinearRoundToNearestFraction": 252,
+   "swUnitsLinearFeetAndInchesFormat": 63,
+   "swUnitsLinearRoundToNearestFraction": 62,
+   "swUpdateExternFilesDispList": 531,
+   "swUpdateMassPropsDuringSave": 30,
+   "swUseAlphaTransparency": 23,
+   "swUseChangedDimensions": 467,
+   "swUseEnglishLanguage": 83,
+   "swUseEnglishLanguageFeatureNames": 262,
+   "swUseFolderAsDefaultSearchLocation": 446,
+   "swUseFolderSearchRules": 0,
+   "swUseModelColorInDrawings": 444,
+   "swUsePositiveInertiaTensorNotation": 770,
+   "swUseShadedFaceHighlight": 20,
+   "swUseShadedPreview": 114,
+   "swUseSimpleOpenGL": 112,
+   "swUseSpeedpakModelColorInDrawings": 478,
+   "swUseSystemSeparatorForDims": 82,
+   "swUserEnableAutoFix": 312,
+   "swUserEnableFreezeBar": 461,
+   "swUserEnablePlasticsMode": 364,
+   "swUserEnablePlasticsMode2": 395,
+   "swViewDispGlobalBBox": 684,
+   "swViewDisplayHideAllTypes": 198,
+   "swViewReverseWheelZoomDirection": 351,
+   "swViewShowAnnotationLinkErrors": 347,
+   "swViewShowAnnotationLinkVariables": 348,
+   "swViewShowAnnotationTextExpression": 835,
+   "swViewSketchRelations": 229,
+   "swViewZoomFitAndCenter": 369,
+   "swViewpointPreserveNormals": 200,
+   "swVrmlStlImportAsPSMesh": 679,
+   "swVrmlStlImportSegmented": 682,
+   "swWarnOnDupCompRefsForDlg": 849,
+   "swWarnSaveUpdateErrors": 329,
+   "swWarnSavingReferencedDoc": 334,
+   "swWarnStartingSketchInContextAssembly": 540,
+   "swWeldmentCollectIdenticalBodies": 657,
+   "swWeldmentEnableAutomaticCutList": 572,
+   "swWeldmentEnableAutomaticUpdate": 573,
+   "swWeldmentGenerateCutlistIDs": 757,
+   "swWeldmentRenameCutlistDescriptionPropertyValue": 597,
+   "swWeldmentUseEnglishDescriptionNameInCutlist": 790,
+   "swWhileOpeningAssembliesAutoDismissMessages": 564,
+   "swXTAssemSaveFormat": 12
+  }
+ },
+ "not_in_api": [
+  "Application",
+  "Dispatch",
+  "EnsureModule",
+  "GetDocumentation",
+  "GetTypeAttr",
+  "GetTypeInfo",
+  "GetTypeInfoCount",
+  "GetVarDesc",
+  "LoadTypeLib",
+  "Part",
+  "QueryPathOfRegTypeLib"
+ ],
+ "tlb_major": 35,
+ "year": 2027
+}
