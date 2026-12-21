@@ -1,17 +1,16 @@
 # solidworks-claude
 
-**AI tooling for SolidWorks.** Claude Code skills that build and edit native, editable SolidWorks models.
+## What it is
 
-## Executive summary
+AI tooling for SolidWorks. [Claude Code](https://code.claude.com/docs/en/setup) drives SolidWorks through its API and builds
+models you can keep editing by hand: named sketches and features, design numbers as global variables with round values, and
+every change made in place in the feature tree.
 
-Ask an AI for CAD and you usually get a dead mesh. This repo makes [Claude Code](https://code.claude.com/docs/en/setup) work
-*inside* SolidWorks through its API, the way an engineer would. Every shape is a named sketch and feature, and every design
-decision is a global variable with a round value. Changes are made in place, so a person can open the result and keep
-editing it by hand. The tooling also learns: each API failure is logged with its cause and turned into a recipe, and
-version differences and design know-how are written to shared files. Lessons from any user, on any SolidWorks version, reach
-everyone through git. This repo is the tooling; the model in `examples/` is only a demo.
+It also learns. Each API failure is logged with its cause and turned into a recipe, so the same mistake doesn't happen twice,
+and git carries those lessons to every user and every SolidWorks version. The model in `examples/` is a demo; this repo is
+the tooling.
 
-## Use it
+## How to use
 
 1. Install everything below, then open your CAD project folder in Claude Code.
 2. Copy `.claude/skills/` from this repo into your project (or link it), and copy `templates/CLAUDE.project.md` to your
