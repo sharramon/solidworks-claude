@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>solidworks-claude: flow and architecture</title>
+<style>
+:root{
+  --bg:#f6f5f2; --panel:#ffffff; --ink:#1d1d1f; --muted:#6b6b70; --line:#d9d7d2; --dim:.28;
+  --you:#c27a00; --claude:#6b4fd8; --know:#1f8a5b; --code:#1f6fd1; --sw:#c43d3d;
+  --shadow:0 1px 2px rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#141416; --panel:#1e1e22; --ink:#ececef; --muted:#9a9aa2; --line:#34343a; --dim:.25;
+    --you:#f0a83a; --claude:#a08cff; --know:#4cc38a; --code:#5aa2ff; --sw:#ff7676; --shadow:none; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:28px 28px 8px;max-width:1280px;margin:0 auto}
+h1{font-size:24px;margin:0 0 6px}
+header p{margin:0;color:var(--muted);max-width:820px}
+main{max-width:1280px;margin:0 auto;padding:12px 28px 48px}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:28px 0 10px}
+
+/* scenario picker */
+.scen{display:flex;flex-wrap:wrap;gap:8px}
+.scen button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);
+  padding:7px 12px;border-radius:999px;cursor:pointer}
+.scen button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.scen button .q{color:var(--muted);font-style:italic}
+.scen button.on .q{color:inherit;opacity:.75}
+
+/* layout */
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;align-items:start;margin-top:14px}
+@media (max-width:1000px){.wrap{grid-template-columns:1fr}}
+
+/* architecture */
+.arch{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;position:relative;z-index:1}
+@media (max-width:760px){.cols{grid-template-columns:1fr 1fr}}
+.col h3{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.node{border:1.5px solid var(--line);border-left:5px solid var(--c);border-radius:9px;padding:7px 9px;margin-bottom:9px;
+  background:var(--panel);font-size:13px;line-height:1.35;transition:opacity .25s,transform .25s,box-shadow .25s;cursor:default}
+.node b{display:block;font-size:13px}
+.node span{color:var(--muted);font-size:12px}
+.node code{font-size:11.5px}
+.you{--c:var(--you)} .claude{--c:var(--claude)} .know{--c:var(--know)} .code{--c:var(--code)} .sw{--c:var(--sw)}
+.arch.active .node{opacity:var(--dim)}
+.arch.active .node.hot{opacity:1;border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent);transform:translateY(-1px)}
+svg.edges{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+svg.edges path{fill:none;stroke:var(--ink);stroke-width:1.6;opacity:.7;stroke-dasharray:5 4;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-18}}
+@media (max-width:760px){svg.edges{display:none}}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+
+/* steps */
+.steps{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow);position:sticky;top:12px}
+.steps h4{margin:0 0 4px;font-size:16px}
+.steps .ask{color:var(--muted);font-style:italic;margin:0 0 12px;font-size:14px}
+ol{list-style:none;margin:0;padding:0;counter-reset:s}
+ol li{counter-increment:s;position:relative;padding:8px 10px 8px 38px;border-radius:9px;cursor:pointer;margin-bottom:4px;font-size:14px}
+ol li::before{content:counter(s);position:absolute;left:9px;top:8px;width:20px;height:20px;border-radius:50%;
+  background:var(--line);color:var(--ink);font-size:12px;text-align:center;line-height:20px;font-weight:600}
+ol li.on{background:color-mix(in srgb,var(--claude) 12%,transparent)}
+ol li.on::before{background:var(--claude);color:#fff}
+ol li .t{font-weight:600;display:block}
+ol li .d{display:none;color:var(--muted);font-size:13px;margin-top:3px}
+ol li.on .d{display:block}
+.ctl{display:flex;gap:8px;margin-top:12px}
+.ctl button{font:inherit;font-size:13px;border:1px solid var(--line);background:transparent;color:var(--ink);padding:6px 12px;border-radius:8px;cursor:pointer}
+.ctl button:hover{border-color:var(--ink)}
+
+/* lower panels */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:900px){.grid3{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow);font-size:14px}
+.card h3{margin:0 0 8px;font-size:15px}
+.card p{margin:0 0 8px}
+.card ul{margin:0;padding-left:18px}
+.card li{margin-bottom:4px}
+.loop{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;margin:6px 0 10px}
+.pill{border:1.5px solid var(--c);border-radius:999px;padding:3px 10px;color:var(--ink)}
+.arrow{color:var(--muted)}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12.5px;background:color-mix(in srgb,var(--ink) 7%,transparent);padding:1px 4px;border-radius:4px}
+.anat{display:grid;grid-template-columns:110px 1fr;gap:4px 10px;font-size:13px}
+.anat div:nth-child(odd){color:var(--muted)}
+footer{color:var(--muted);font-size:12px;margin-top:28px}
+</style>
+</head>
+<body>
+<header>
+  <h1>How the SolidWorks skills work</h1>
+  <p>Pick a scenario, then step through it. Each step lights up the parts involved and draws the arrows between them.
+  Everything to the right of "Claude Code" is plain files in the <code>solidworks-claude</code> repo, plus SolidWorks itself.</p>
+</header>
+<main>
+  <h2>Scenarios</h2>
+  <div class="scen" id="scen"></div>
+
+  <div class="wrap">
+    <section class="arch" id="arch">
+      <svg class="edges" id="edges"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs></svg>
+      <div class="cols">
+        <div class="col">
+          <h3>You</h3>
+          <div class="node you" id="n-ask"><b>Your command</b><span>"make the wings 6 mm"</span></div>
+          <div class="node you" id="n-hand"><b>Hand edits</b><span>you change the model in SolidWorks directly</span></div>
+          <div class="node you" id="n-ok"><b>Your decisions</b><span>approve rounding, deletes, what to send</span></div>
+          <div class="node you" id="n-report"><b>Report to you</b><span>what changed, old → new, as a table</span></div>
+        </div>
+        <div class="col">
+          <h3>Claude Code</h3>
+          <div class="node claude" id="n-claude"><b>Claude</b><span>reads the request, picks the skill by its description</span></div>
+          <div class="node claude" id="n-claudemd"><b>Project CLAUDE.md</b><span>which files, part frame, globals, values to keep, receivers</span></div>
+          <div class="node claude" id="n-native"><b>solidworks-native</b><span>build &amp; edit</span></div>
+          <div class="node claude" id="n-version"><b>sw-version-compat</b><span>first run / new version</span></div>
+          <div class="node claude" id="n-errlog"><b>sw-api-errorlog</b><span>past failures, diagnose</span></div>
+          <div class="node claude" id="n-review"><b>sw-design-review</b><span>audit before sharing</span></div>
+          <div class="node claude" id="n-measure"><b>sw-measure</b><span>holes, sizes, clearance</span></div>
+          <div class="node claude" id="n-share"><b>sw-export-share</b><span>STL / STEP / 2026 copies</span></div>
+        </div>
+        <div class="col">
+          <h3>Knowledge</h3>
+          <div class="node know" id="n-recipes"><b>RECIPES.md</b><span>the how: "to do X, do it this way" (verified / unverified)</span></div>
+          <div class="node know" id="n-log"><b>log/ (one file per entry)</b><span>the why: each failure, cause, class, fix, versions</span></div>
+          <div class="node know" id="n-versions"><b>versions/&lt;year&gt;.md + manifests</b><span>only what differs per version; <code>sw2027.json</code>, <code>sw2026.json</code></span></div>
+          <div class="node know" id="n-rules"><b>sw-design-rules</b><span>round numbers, naming, fasteners, printing: any version, people add rules</span></div>
+        </div>
+        <div class="col">
+          <h3>Python helpers</h3>
+          <div class="node code" id="n-vcheck"><b>version_check.py</b><span>compare API across versions, no SolidWorks needed</span></div>
+          <div class="node code" id="n-setup"><b>check_setup.py</b><span>build test: box, change a global, close unsaved</span></div>
+          <div class="node code" id="n-swlib"><b>swlib.py</b><span><code>attach</code> <code>set_global</code> <code>sketch</code> <code>cut</code> <code>rollback_before</code> …</span></div>
+          <div class="node code" id="n-helpers"><b>swmeasure / swreview / swshare</b><span>measure, audit, export</span></div>
+        </div>
+        <div class="col">
+          <h3>SolidWorks</h3>
+          <div class="node sw" id="n-tlb"><b>Type library + constants</b><span>sldworks.tlb, swconst.tlb (found via registry)</span></div>
+          <div class="node sw" id="n-app"><b>SolidWorks (COM API)</b><span>the same version as the type library</span></div>
+          <div class="node sw" id="n-master"><b>Master model</b><span><code>master/*.SLDPRT</code>, the only source of truth</span></div>
+          <div class="node sw" id="n-snap"><b>snapshots/</b><span>backup before every edit</span></div>
+          <div class="node sw" id="n-send"><b>Send folder</b><span>dated, zips by type, README</span></div>
+        </div>
+      </div>
+      <div class="legend">
+        <span><i style="background:var(--you)"></i>you</span><span><i style="background:var(--claude)"></i>Claude + skills</span>
+        <span><i style="background:var(--know)"></i>knowledge files</span><span><i style="background:var(--code)"></i>Python helpers</span>
+        <span><i style="background:var(--sw)"></i>SolidWorks + files</span>
+      </div>
+    </section>
+
+    <aside class="steps">
+      <h4 id="s-title"></h4>
+      <p class="ask" id="s-ask"></p>
+      <ol id="s-list"></ol>
+      <div class="ctl"><button id="prev">← Back</button><button id="next">Next →</button><button id="play">▶ Play</button></div>
+    </aside>
+  </div>
+
+  <h2>The parts that make it work</h2>
+  <div class="grid3">
+    <div class="card">
+      <h3>The learning loop</h3>
+      <div class="loop">
+        <span class="pill" style="--c:var(--sw)">call fails</span><span class="arrow">→</span>
+        <span class="pill" style="--c:var(--know)">seen before? grep</span><span class="arrow">→</span>
+        <span class="pill" style="--c:var(--claude)">diagnose + LOG</span><span class="arrow">→</span>
+        <span class="pill" style="--c:var(--know)">recipe</span><span class="arrow">→</span>
+        <span class="pill" style="--c:var(--code)">helper fixed</span>
+      </div>
+      <p>log/ keeps the <b>why</b> (one file per entry, so merges never clash), RECIPES.md the <b>how</b>, versions/&lt;year&gt;.md only what differs per version. Recipes are checked before every API task, so a solved failure doesn't happen again.</p>
+      <p>Design feedback goes into sw-design-rules. Everything returns to the shared repo by pull request (CONTRIBUTING.md), so what a collaborator learns reaches everyone.</p>
+    </div>
+    <div class="card">
+      <h3>Anatomy of a skill</h3>
+      <div class="anat">
+        <div>description</div><div>when Claude loads it (one line)</div>
+        <div>Purpose</div><div>why it exists, what success looks like. Fixed.</div>
+        <div>Instructions</div><div>workflow, recipes, rules. Evolve.</div>
+        <div>Helper .py</div><div>code it runs, finds <code>swlib</code> by its own path</div>
+        <div>Per version</div><div>branch on <code>TLB_MAJOR</code>; a parallel <code>&lt;skill&gt;-sw2026/</code> only if the instructions diverge</div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>No machine paths</h3>
+      <ul>
+        <li>Project facts: the project's <code>CLAUDE.md</code> (relative paths).</li>
+        <li>SolidWorks files: asked from the registry / SolidWorks.</li>
+        <li>Skills find each other relative to their own folder.</li>
+        <li>This project's <code>.claude/skills</code> is a link to the repo, so there's one copy to maintain.</li>
+      </ul>
+    </div>
+  </div>
+  <footer>solidworks-claude: skills for driving SolidWorks natively from Claude Code. Diagram of the design as of 2026-12-21; helpers marked unverified have not run on a model yet.</footer>
+</main>
+
+<script>
+const S = {
+  startup: {
+    name: "Startup on a new machine", ask: "First session on a collaborator's PC (SolidWorks 2026)",
+    steps: [
+      ["You open the project and ask for something", "Claude Code loads the project's CLAUDE.md (files, frame, globals) and the one-line description of every skill.",
+        ["n-ask","n-claude","n-claudemd"], [["n-ask","n-claude"],["n-claudemd","n-claude"]]],
+      ["First use on this machine → version check", "solidworks-native's setup step says: before touching any model, run sw-version-compat.",
+        ["n-claude","n-native","n-version"], [["n-native","n-version"]]],
+      ["version_check.py reads this version's API", "Finds sldworks.tlb + swconst.tlb through the registry (SolidWorks not started), records every method, argument and constant the repo uses → manifests/sw2026.json.",
+        ["n-version","n-vcheck","n-tlb","n-versions"], [["n-vcheck","n-tlb"],["n-vcheck","n-versions"]]],
+      ["Compare with the recorded versions", "Diff against sw2027.json. 0 differences → fine. A difference → branch the helper on TLB_MAJOR, note it in the recipe, log it.",
+        ["n-vcheck","n-versions","n-recipes","n-log"], [["n-versions","n-vcheck"],["n-vcheck","n-recipes"]]],
+      ["Build test (--build)", "check_setup.py starts SolidWorks 2026 (same version as the API it loaded), builds a 40×20×10 box from globals, changes the height, checks volume 8 → 12 cm³, closes it unsaved.",
+        ["n-setup","n-swlib","n-app"], [["n-setup","n-swlib"],["n-swlib","n-app"]]],
+      ["Record and report", "versions/2026.md gets filled in. You get one line: \"2026 ready: 0 API differences, build test passed.\" Then your actual request runs.",
+        ["n-versions","n-report"], [["n-version","n-report"]]]
+    ]},
+  value: {
+    name: "Change a value", ask: "\"Make the wings 6 mm thick\"",
+    steps: [
+      ["Pick the skill", "The request changes geometry → solidworks-native. Its recipe for this: change the global variable, not the sketch.",
+        ["n-ask","n-claude","n-native","n-recipes"], [["n-ask","n-claude"],["n-claude","n-native"],["n-recipes","n-native"]]],
+      ["Back up first", "save_copy → snapshots/head_mount_before_wing_6mm.SLDPRT.",
+        ["n-swlib","n-master","n-snap"], [["n-swlib","n-master"],["n-master","n-snap"]]],
+      ["Re-read the model", "attach(), features(), equations(): you may have edited by hand since last time, so nothing is assumed.",
+        ["n-swlib","n-app","n-master"], [["n-swlib","n-app"],["n-app","n-master"]]],
+      ["Check the number against the rules", "6.0 is a whole mm: fine. (3.93 would be questioned: whole mm first, then 0.1 steps.)",
+        ["n-rules","n-native"], [["n-rules","n-native"]]],
+      ["Change it in place", "set_global(\"WING_T\", 6) → SetEquation, EvaluateAll, rebuild. rebuild_errors() must be empty, every feature name still there.",
+        ["n-swlib","n-app","n-master"], [["n-swlib","n-app"],["n-app","n-master"]]],
+      ["Measure what changed and report", "sw-measure: wing thickness 8.0 → 6.0, hole positions unchanged. Saved.",
+        ["n-measure","n-helpers","n-report"], [["n-measure","n-helpers"],["n-helpers","n-report"]]]
+    ]},
+  feature: {
+    name: "Add a feature", ask: "\"Add 4 M3 holes on a 20 × 30 pattern in the top plate\"",
+    steps: [
+      ["Look up the recipes", "Sketch → circle_dims → cut; rollback_before if the cut must sit before another feature.",
+        ["n-claude","n-native","n-recipes"], [["n-recipes","n-native"]]],
+      ["Design numbers become globals", "HOLE_D = 3.4, HOLE_PITCH_X = 20, HOLE_PITCH_Z = 30: round, named, editable later.",
+        ["n-swlib","n-master","n-rules"], [["n-rules","n-swlib"],["n-swlib","n-master"]]],
+      ["Named sketch, fully defined", "\"M3 grid holes sketch\": dimensions tied to the globals, end_dims() must return 3 (fully defined).",
+        ["n-swlib","n-app"], [["n-swlib","n-app"]]],
+      ["Named cut, found by name diff", "Cut \"M3 grid holes\". The new feature is found by comparing names before and after, never \"last in tree\" (E-019).",
+        ["n-swlib","n-app","n-log"], [["n-log","n-swlib"],["n-swlib","n-app"]]],
+      ["Verify and measure", "Rebuild clean; hole table: 4 × Ø3.4, centre to centre 20.0 and 30.0.",
+        ["n-measure","n-helpers","n-report"], [["n-helpers","n-report"]]]
+    ]},
+  hand: {
+    name: "You edited by hand", ask: "You dragged a sketch in SolidWorks, then ask for something else",
+    steps: [
+      ["You change the model directly", "e.g. you typed 12.37 into a sketch dimension and added Cut-Extrude14.",
+        ["n-hand","n-app","n-master"], [["n-hand","n-app"],["n-app","n-master"]]],
+      ["Next command: re-read first", "Claude never works from memory of the model: features() and equations() again.",
+        ["n-ask","n-claude","n-swlib","n-master"], [["n-ask","n-claude"],["n-swlib","n-master"]]],
+      ["Notice what breaks the rules", "A non-round literal (12.37) and a default name (Cut-Extrude14). Claude mentions them; it does not touch your geometry unasked.",
+        ["n-rules","n-review","n-report"], [["n-rules","n-review"],["n-review","n-report"]]],
+      ["You decide", "\"Make it 12.4 and call the cut 'Cable slot'\", or leave it. Then the original command runs.",
+        ["n-ok","n-native"], [["n-ok","n-native"]]]
+    ]},
+  fail: {
+    name: "A call fails", ask: "AddDimension2 returns None while dimensioning a sketch",
+    steps: [
+      ["Stop, don't retry blindly", "The exact symptom is captured: which call, which arguments, what came back.",
+        ["n-swlib","n-app","n-errlog"], [["n-app","n-swlib"],["n-swlib","n-errlog"]]],
+      ["Seen this before?", "grep RECIPES.md, log/ and versions/2027.md for \"AddDimension2\" and \"None\" → E-006: the point lies ON the plane, use a COINCIDENT relation. Apply it and cite E-006.",
+        ["n-errlog","n-recipes","n-log"], [["n-errlog","n-log"],["n-errlog","n-recipes"]]],
+      ["If not: diagnose", "Check the real signature (type library) and enum values, try a minimal case, then classify: GENERAL / SPECIFIC / BINDING / HALLUCINATION / ENVIRONMENT.",
+        ["n-errlog","n-tlb","n-log"], [["n-errlog","n-tlb"],["n-errlog","n-log"]]],
+      ["Solved → recipe + helper fix", "New entry log/2026-12-22_AddDimension2_….md, the recipe updated (verified, Why: that entry), swlib fixed so it can't recur. Next time step 2 catches it.",
+        ["n-log","n-recipes","n-swlib"], [["n-log","n-recipes"],["n-recipes","n-swlib"]]]
+    ]},
+  send: {
+    name: "Review and send", ask: "\"Send the mount to the lab\" (they have SolidWorks 2026)",
+    steps: [
+      ["Audit first", "sw-design-review reads the model: non-round values, under-defined sketches, default names, unused globals. It changes nothing.",
+        ["n-ask","n-review","n-helpers","n-master"], [["n-ask","n-review"],["n-helpers","n-master"]]],
+      ["You approve the fixes", "e.g. SPACER_REAR 11.51 → 11.5. solidworks-native applies them (backup first), audit again.",
+        ["n-ok","n-native","n-swlib","n-master","n-snap"], [["n-ok","n-native"],["n-swlib","n-master"]]],
+      ["Key measurements", "Hole pattern, plate size, spacer lengths: a short table for the README.",
+        ["n-measure","n-helpers"], [["n-measure","n-helpers"]]],
+      ["Export + copies for 2026", "STL/STEP per part. copy_for_version: copy files first, down-save the COPIES to 19000, verify each, close only those copies (E-024).",
+        ["n-share","n-helpers","n-app","n-send","n-versions"], [["n-share","n-helpers"],["n-app","n-send"]]],
+      ["Send folder", "Dated folder, zips by type, README with every printed part and screw. Checklist catches missing spacers.",
+        ["n-send","n-report"], [["n-send","n-report"]]]
+    ]}
+};
+const order = ["startup","value","feature","hand","fail","send"];
+let cur = "startup", idx = 0, timer = null;
+const $ = id => document.getElementById(id);
+
+function buildPicker(){
+  const box = $("scen");
+  order.forEach(k => {
+    const b = document.createElement("button");
+    b.innerHTML = S[k].name;
+    b.onclick = () => { stop(); cur = k; idx = 0; render(); };
+    b.dataset.k = k; box.appendChild(b);
+  });
+}
+function render(){
+  document.querySelectorAll(".scen button").forEach(b => b.classList.toggle("on", b.dataset.k === cur));
+  const sc = S[cur];
+  $("s-title").textContent = sc.name; $("s-ask").textContent = sc.ask;
+  const ol = $("s-list"); ol.innerHTML = "";
+  sc.steps.forEach((s, i) => {
+    const li = document.createElement("li");
+    li.innerHTML = `<span class="t">${s[0]}</span><span class="d">${s[1]}</span>`;
+    li.classList.toggle("on", i === idx);
+    li.onclick = () => { stop(); idx = i; render(); };
+    ol.appendChild(li);
+  });
+  const [, , nodes] = sc.steps[idx];
+  $("arch").classList.add("active");
+  document.querySelectorAll(".node").forEach(n => n.classList.toggle("hot", nodes.includes(n.id)));
+  drawEdges();
+}
+function drawEdges(){
+  const svg = $("edges"), arch = $("arch");
+  svg.querySelectorAll("path.e").forEach(p => p.remove());
+  const edges = S[cur].steps[idx][3] || [];
+  const R = arch.getBoundingClientRect();
+  svg.setAttribute("viewBox", `0 0 ${R.width} ${R.height}`);
+  svg.style.color = getComputedStyle(document.body).color;
+  edges.forEach(([a, b]) => {
+    const A = $(a).getBoundingClientRect(), B = $(b).getBoundingClientRect();
+    let x1, y1, x2, y2;
+    if (Math.abs(A.left - B.left) < 20) {            // same column: go out the right side and back
+      x1 = A.right - R.left; y1 = A.top + A.height / 2 - R.top;
+      x2 = B.right - R.left; y2 = B.top + B.height / 2 - R.top;
+      const bulge = Math.max(x1, x2) + 26;
+      var d = `M${x1},${y1} C${bulge},${y1} ${bulge},${y2} ${x2 + 2},${y2}`;
+    } else {
+      const ltr = A.left < B.left;
+      x1 = (ltr ? A.right : A.left) - R.left; y1 = A.top + A.height / 2 - R.top;
+      x2 = (ltr ? B.left : B.right) - R.left; y2 = B.top + B.height / 2 - R.top;
+      const mx = (x1 + x2) / 2;
+      var d = `M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2 + (ltr ? -2 : 2)},${y2}`;
+    }
+    const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    p.setAttribute("d", d); p.setAttribute("class", "e"); p.setAttribute("marker-end", "url(#ah)");
+    svg.appendChild(p);
+  });
+}
+function step(n){
+  const len = S[cur].steps.length;
+  idx = Math.min(len - 1, Math.max(0, idx + n)); render();
+}
+function stop(){ if (timer) { clearInterval(timer); timer = null; $("play").textContent = "▶ Play"; } }
+$("prev").onclick = () => { stop(); step(-1); };
+$("next").onclick = () => { stop(); step(1); };
+$("play").onclick = () => {
+  if (timer) return stop();
+  $("play").textContent = "❚❚ Pause";
+  if (idx === S[cur].steps.length - 1) { idx = 0; render(); }
+  timer = setInterval(() => {
+    if (idx >= S[cur].steps.length - 1) {
+      const k = order.indexOf(cur);
+      if (k === order.length - 1) return stop();
+      cur = order[k + 1]; idx = 0; render();
+    } else step(1);
+  }, 2600);
+};
+document.addEventListener("keydown", e => { if (e.key === "ArrowRight") { stop(); step(1); } if (e.key === "ArrowLeft") { stop(); step(-1); } });
+window.addEventListener("resize", drawEdges);
+buildPicker(); render();
+</script>
+</body>
+</html>
